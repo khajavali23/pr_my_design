@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects – Atamisa</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/vendor/swiper-bundle.min.css">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="assets/fonts/atamisa-icon/atamisa-icon.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="page-projects page-projects-style-02">
+<div id="page" class="site">
+
+<!-- ===== Shared header: same markup as components/header.html ===== -->
+<!-- Header (reference: Elementor template 1740). Transparent, absolutely positioned over the first section; not sticky. -->
+<header class="site-header" data-ref="header">
+  <div class="header-inner">
+    <div class="header-brand" data-ref="be5a835">
+      <a class="site-logo" href="index.html" data-ref="bfbc265" aria-label="Atamisa home"><img src="assets/images/original/brand/logo.svg" width="164" height="36" alt="Atamisa"></a>
+    </div>
+
+    <nav class="main-navigation" data-ref="5025608" aria-label="Primary">
+      <ul class="menu">
+        <li class="menu-item menu-item-has-mega">
+          <a href="index.html"><span class="hover-text" data-name="Home"><span>Home</span></span></a>
+          <div class="mega-menu" data-ref="5086">
+            <div class="mega-menu-inner">
+              <a class="mega-item" href="index.html">
+                <span class="mega-thumb"><img src="assets/images/original/megamenu/menu_h1.jpg" width="410" height="460" alt=""></span>
+                <span class="mega-title">Homepage 01</span>
+              </a>
+              <a class="mega-item" href="#">
+                <span class="mega-thumb"><img src="assets/images/original/megamenu/menu_h2.jpg" width="410" height="460" alt=""></span>
+                <span class="mega-title">Homepage 02</span>
+              </a>
+              <a class="mega-item" href="#">
+                <span class="mega-thumb"><img src="assets/images/original/megamenu/menu_h3.jpg" width="410" height="460" alt=""></span>
+                <span class="mega-title">Homepage 03</span>
+              </a>
+              <a class="mega-item" href="#">
+                <span class="mega-thumb"><img src="assets/images/original/megamenu/menu_h4.jpg" width="410" height="460" alt=""></span>
+                <span class="mega-title">Homepage 04</span>
+              </a>
+            </div>
+          </div>
+        </li>
+        <li class="menu-item menu-item-has-children">
+          <a href="#"><span class="hover-text" data-name="Pages"><span>Pages</span></span></a>
+          <ul class="sub-menu">
+            <li><a href="about.html"><span>About Us</span></a></li>
+            <li><a href="#"><span>Our Team</span></a></li>
+            <li><a href="#"><span>Team Single</span></a></li>
+            <li><a href="#"><span>Pricing Plan</span></a></li>
+            <li><a href="#"><span>FAQs Page</span></a></li>
+            <li><a href="#"><span>404 Error Page</span></a></li>
+          </ul>
+        </li>
+        <li class="menu-item menu-item-has-children">
+          <a href="business.html"><span class="hover-text" data-name="Services"><span>Services</span></span></a>
+          <ul class="sub-menu">
+            <li><a href="business.html"><span>Services Style 01</span></a></li>
+            <li><a href="#"><span>Services Style 02</span></a></li>
+            <li><a href="#"><span>Services Style 03</span></a></li>
+            <li><a href="#"><span>Service Details</span></a></li>
+          </ul>
+        </li>
+        <li class="menu-item menu-item-has-children current-menu-ancestor current-menu-parent">
+          <a href="projects.html"><span class="hover-text" data-name="Projects"><span>Projects</span></span></a>
+          <ul class="sub-menu">
+            <li><a href="projects.html"><span>Projects Style 01</span></a></li>
+            <li class="current-menu-item"><a href="gallery.html" aria-current="page"><span>Projects Style 02</span></a></li>
+            <li><a href="project-details.html"><span>Project Details</span></a></li>
+          </ul>
+        </li>
+        <li class="menu-item menu-item-has-children current_page_parent">
+          <a href="blog.html"><span class="hover-text" data-name="Blog"><span>Blog</span></span></a>
+          <ul class="sub-menu">
+            <li><a href="blog.html"><span>Blog Standard</span></a></li>
+            <li><a href="#"><span>Blog Grid</span></a></li>
+            <li><a href="#"><span>Blog List</span></a></li>
+            <li><a href="blog-details.html"><span>Single Blog</span></a></li>
+          </ul>
+        </li>
+        <li class="menu-item">
+          <a href="contact.html"><span class="hover-text" data-name="Contact"><span>Contact</span></span></a>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="header-actions" data-ref="793d335">
+      <div class="header-phone" data-ref="df69dcd">
+        <a class="header-phone-icon" href="tel:+1890123456" tabindex="-1" aria-hidden="true"><i class="atamisa-icon-phone"></i></a>
+        <a class="header-phone-text" href="tel:+1890123456">Call us: <b>+1890 123 456</b></a>
+      </div>
+      <div class="header-cta" data-ref="d4b84f9">
+        <a class="at-button" href="contact.html"><span class="at-button-text">get in touch</span><span class="at-button-icon"><span class="icon-hover"><i class="atamisa-icon-arrow-right-up"></i></span><span class="icon-default"><i class="atamisa-icon-arrow-right-up"></i></span></span></a>
+      </div>
+      <button class="menu-toggle" type="button" data-ref="6a6c4f4" aria-controls="mobileNav" aria-label="Open menu"><i class="atamisa-icon-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile drawer (theme: .atamisa-mobile-nav, toggled by html.mobile-nav-active). Sub-menu toggles are injected by main.js. -->
+<div class="atamisa-mobile-nav" id="mobileNav" aria-label="Mobile menu">
+  <div class="menu-scroll-mobile">
+    <div class="site-branding"><a href="index.html"><img src="assets/images/original/brand/logo.svg" width="164" height="36" alt="Atamisa"></a></div>
+    <a href="#" class="mobile-nav-close" aria-label="Close menu"><i class="atamisa-icon-times"></i></a>
+    <nav class="mobile-navigation" aria-label="Mobile Navigation">
+      <ul class="menu">
+        <li class="menu-item menu-item-has-children"><a href="index.html">Home</a>
+          <ul class="sub-menu"><li class="menu-item"><a href="index.html">Home 1</a></li><li class="menu-item"><a href="#">Home 2</a></li><li class="menu-item"><a href="#">Home 3</a></li><li class="menu-item"><a href="#">Home 4</a></li></ul></li>
+        <li class="menu-item menu-item-has-children"><a href="#">Pages</a>
+          <ul class="sub-menu"><li class="menu-item"><a href="about.html">About Us</a></li><li class="menu-item"><a href="#">Our Team</a></li><li class="menu-item"><a href="#">Team Single</a></li><li class="menu-item"><a href="#">Pricing Plan</a></li><li class="menu-item"><a href="#">FAQs Page</a></li><li class="menu-item"><a href="#">404 Error Page</a></li></ul></li>
+        <li class="menu-item menu-item-has-children"><a href="business.html">Services</a>
+          <ul class="sub-menu"><li class="menu-item"><a href="business.html">Services Style 01</a></li><li class="menu-item"><a href="#">Services Style 02</a></li><li class="menu-item"><a href="#">Services Style 03</a></li><li class="menu-item"><a href="#">Service Details</a></li></ul></li>
+        <li class="menu-item menu-item-has-children current-menu-ancestor current-menu-parent"><a href="projects.html">Projects</a>
+          <ul class="sub-menu"><li class="menu-item"><a href="projects.html">Projects Style 01</a></li><li class="menu-item current-menu-item"><a href="gallery.html" aria-current="page">Projects Style 02</a></li><li class="menu-item"><a href="project-details.html">Project Details</a></li></ul></li>
+        <li class="menu-item menu-item-has-children current_page_parent"><a href="blog.html">Blog</a>
+          <ul class="sub-menu"><li class="menu-item"><a href="blog.html">Blog Standard</a></li><li class="menu-item"><a href="#">Blog Grid</a></li><li class="menu-item"><a href="#">Blog List</a></li><li class="menu-item"><a href="blog-details.html">Single Blog</a></li></ul></li>
+        <li class="menu-item"><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</div>
+<div class="atamisa-overlay"></div>
+<!-- ===== end shared component ===== -->
+
+<main id="main" class="site-main">
+
+  <!-- Inner-page title banner (components/page-title.html) -->
+  <section class="page-title-bar" data-ref="a6ec552" style="background-image:url('assets/images/original/page-title/blog-bc.jpg')">
+    <div class="page-title-overlay"></div>
+    <div class="page-title-inner">
+      <h1 class="page-title">Our Projects</h1>
+      <nav class="breadcrumb-trail" aria-label="Breadcrumb">
+        <a href="index.html">Home</a><span class="breadcrumb-sep"><i class="atamisa-icon-square-1"></i></span><span class="breadcrumb-current">Projects</span>
+      </nav>
+    </div>
+  </section>
+
+  <!-- PROJECT ARCHIVE – Style 2 (reference: /projects/?project_style=2). 3 columns, 9 per page, filter + paging run client-side (js: initProjectArchive) -->
+  <div class="pj-archive">
+    <div class="pj-archive-inner">
+      <div class="pj-archive-content js-project-archive" data-per-page="9">
+        <div class="pj-filter">
+          <form method="get" class="pj-filter-form" action="gallery.html">
+            <select name="type" aria-label="Project Type"><option selected value="">Project Type</option><option value="apartment">Apartment</option><option value="building">Building</option><option value="industrial">Industrial</option><option value="office">Office</option><option value="residential">Residential</option><option value="villa">Villa</option></select>
+            <select name="location" aria-label="Project Location"><option selected value="">Project Location</option><option value="chicago-illinois">Chicago, Illinois</option><option value="denver-colorado">Denver, Colorado</option><option value="los-angeles-california">Los Angeles, California</option><option value="miami-beach-florida">Miami Beach, Florida</option><option value="naples-florida">Naples, Florida</option><option value="seattle-washington">Seattle, Washington</option></select>
+            <select name="budget" aria-label="Project Budget"><option selected value="">Project Budget</option><option value="400k-1-2m">$400k – $1.2M</option><option value="500k-1-7m">$500k – $1.7M</option><option value="600k-1-9m">$600k – $1.9M</option><option value="700k-2m">$700k – $2M</option><option value="800k-2-2m">$800k – $2.2M</option></select>
+            <div class="pj-filter-btn-wrap"><button class="pj-search-btn" type="submit"><i class="atamisa-icon-search"></i>Search</button></div>
+          </form>
+        </div>
+
+        <div class="pj-grid pj-cols-desktop-3 pj-cols-tablet-2">
+          <div class="pj-grid-item" data-id="the-palm-residence" data-type="apartment" data-location="chicago-illinois" data-budget="400k-1-2m">
+            <div class="pj-item pj-style-2">
+              <div class="pj-thumb"><img src="assets/images/original/projects/project_16.jpg" width="1300" height="867" alt="" decoding="async" srcset="assets/images/original/projects/project_16.jpg 1300w, assets/images/original/projects/project_16-300x200.jpg 300w, assets/images/original/projects/project_16-1024x683.jpg 1024w, assets/images/original/projects/project_16-768x512.jpg 768w" sizes="(max-width: 1300px) 100vw, 1300px">
+                <div class="pj-location"><i class="atamisa-icon-map-pin-line"></i><a href="#">Chicago, Illinois</a></div></div>
+              <div class="pj-content">
+                <h4 class="pj-title"><a href="project-details.html"><span>The Palm Residence</span></a></h4>
+                <div class="pj-excerpt"><p>A serene modern home surrounded by lush gardens, combining natural beauty with elegant design for a truly peaceful living experience.</p></div>
+                <div class="pj-meta"><div class="pj-info"><div class="pj-info-item"><i class="atamisa-icon-bedroom"></i><span class="pj-info-value">6</span></div><div class="pj-info-item"><i class="atamisa-icon-bath"></i><span class="pj-info-value">3</span></div><div class="pj-info-item"><i class="atamisa-icon-car"></i><span class="pj-info-value">2</span></div><div class="pj-info-item"><i class="atamisa-icon-land-area"></i><span class="pj-info-value">1200 SQFT</span></div></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="pj-grid-item" data-id="lakeview-villa" data-type="building" data-location="denver-colorado" data-budget="500k-1-7m">
+            <div class="pj-item pj-style-2">
+              <div class="pj-thumb"><img src="assets/images/original/projects/project_15.jpg" width="1300" height="867" alt="" decoding="async" srcset="assets/images/original/projects/project_15.jpg 1300w, assets/images/original/projects/project_15-300x200.jpg 300w, assets/images/original/projects/project_15-1024x683.jpg 1024w, assets/images/original/projects/project_15-768x512.jpg 768w" sizes="(max-width: 1300px) 100vw, 1300px">
+                <div class="pj-location"><i class="atamisa-icon-map-pin-line"></i><a href="#">Denver, Colorado</a></div></div>
+              <div class="pj-content">
+                <h4 class="pj-title"><a href="project-details.html"><span>Lakeview Villa</span></a></h4>
+                <div class="pj-excerpt"><p>Overlooking a tranquil lake, this villa offers open spaces, floor-to-ceiling windows, and a perfect blend of comfort and sophistication.</p></div>
+                <div class="pj-meta"><div class="pj-info"><div class="pj-info-item"><i class="atamisa-icon-bedroom"></i><span class="pj-info-value">6</span></div><div class="pj-info-item"><i class="atamisa-icon-bath"></i><span class="pj-info-value">3</span></div><div class="pj-info-item"><i class="atamisa-icon-car"></i><span class="pj-info-value">2</span></div><div class="pj-info-item"><i class="atamisa-icon-land-area"></i><span class="pj-info-value">1245 SQFT</span></div></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="pj-grid-item" data-id="the-orchid-house" data-type="industrial" data-location="los-angeles-california" data-budget="600k-1-9m">
+            <div class="pj-item pj-style-2">
+              <div class="pj-thumb"><img src="assets/images/original/projects/project_14.jpg" width="1300" height="867" alt="" decoding="async" srcset="assets/images/original/projects/project_14.jpg 1300w, assets/images/original/projects/project_14-300x200.jpg 300w, assets/images/original/projects/project_14-1024x683.jpg 1024w, assets/images/original/projects/project_14-768x512.jpg 768w" sizes="(max-width: 1300px) 100vw, 1300px">
+                <div class="pj-location"><i class="atamisa-icon-map-pin-line"></i><a href="#">Los Angeles, California</a></div></div>
+              <div class="pj-content">
+                <h4 class="pj-title"><a href="project-details.html"><span>The Orchid House</span></a></h4>
+                <div class="pj-excerpt"><p>Inspired by northern lights, this bright and airy space invites warmth, creativity, and calm living in the vibrant city of Seattle.</p></div>
+                <div class="pj-meta"><div class="pj-info"><div class="pj-info-item"><i class="atamisa-icon-bedroom"></i><span class="pj-info-value">8</span></div><div class="pj-info-item"><i class="atamisa-icon-bath"></i><span class="pj-info-value">6</span></div><div class="pj-info-item"><i class="atamisa-icon-car"></i><span class="pj-info-value">5</span></div><div class="pj-info-item"><i class="atamisa-icon-land-area"></i><span class="pj-info-value">1400 SQFT</span></div></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="pj-grid-item" data-id="mixed-use-development" data-type="office" data-location="miami-beach-florida" data-budget="700k-2m">
+            <div class="pj-item pj-style-2">
+              <div class="pj-thumb"><img src="assets/images/original/projects/project_13.jpg" width="1300" height="867" alt="" decoding="async" srcset="assets/images/original/projects/project_13.jpg 1300w, assets/images/original/projects/project_13-300x200.jpg 300w, assets/images/original/projects/project_13-1024x683.jpg 1024w, assets/images/original/projects/project_13-768x512.jpg 768w" sizes="(max-width: 1300px) 100vw, 1300px">
+                <div class="pj-location"><i class="atamisa-icon-map-pin-line"></i><a href="#">Miami Beach, Florida</a></div></div>
+              <div class="pj-content">
+                <h4 class="pj-title"><a href="project-details.html"><span>Mixed-Use Development</span></a></h4>
+                <div class="pj-excerpt"><p>A luxurious retreat in the heart of Los Angeles, where modern architecture meets tropical vibes and seamless indoor–outdoor living.</p></div>
+                <div class="pj-meta"><div class="pj-info"><div class="pj-info-item"><i class="atamisa-icon-bedroom"></i><span class="pj-info-value">6</span></div><div class="pj-info-item"><i class="atamisa-icon-bath"></i><span class="pj-info-value">3</span></div><div class="pj-info-item"><i class="atamisa-icon-car"></i><span class="pj-info-value">3</span></div><div class="pj-info-item"><i class="atamisa-icon-land-area"></i><span class="pj-info-value">1200 SQFT</span></div></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="pj-grid-item" data-id="greenview-apartments" data-type="residential" data-location="naples-florida" data-budget="800k-2-2m">
+            <div class="pj-item pj-style-2">
+              <div class="pj-thumb"><img src="assets/images/original/projects/project_12.jpg" width="1300" height="867" alt="" decoding="async" srcset="assets/images/original/projects/project_12.jpg 1300w, assets/images/original/projects/project_12-300x200.jpg 300w, assets/images/original/projects/project_12-1024x683.jpg 1024w, assets/images/original/projects/project_12-768x512.jpg 768w" sizes="(max-width: 1300px) 100vw, 1300px">
+                <div class="pj-location"><i class="atamisa-icon-map-pin-line"></i><a href="#">Naples, Florida</a></div></div>
+              <div class="pj-content">
+                <h4 class="pj-title"><a href="project-details.html"><span>Greenview Apartments</span></a></h4>
+                <div class="pj-excerpt"><p>Coastal elegance defined, featuring ocean views, minimalist interiors, and a design that celebrates sunlight, breeze, and relaxation.</p></div>
+                <div class="pj-meta"><div class="pj-info"><div class="pj-info-item"><i class="atamisa-icon-bedroom"></i><span class="pj-info-value">6</span></div><div class="pj-info-item"><i class="atamisa-icon-bath"></i><span class="pj-info-value">6</span></div><div class="pj-info-item"><i class="atamisa-icon-car"></i><span class="pj-info-value">5</span></div><div class="pj-info-item"><i class="atamisa-icon-land-area"></i><span class="pj-info-value">1245 SQFT</span></div></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="pj-grid-item" data-id="premier-office-tower" data-type="villa" data-location="seattle-washington" data-budget="800k-2-2m">
+            <div class="pj-item pj-style-2">
+              <div class="pj-thumb"><img src="assets/images/original/projects/project_11.jpg" width="1300" height="867" alt="" decoding="async" srcset="assets/images/original/projects/project_11.jpg 1300w, assets/images/original/projects/project_11-300x200.jpg 300w, assets/images/original/projects/project_11-1024x683.jpg 1024w, assets/images/original/projects/project_11-768x512.jpg 768w" sizes="(max-width: 1300px) 100vw, 1300px">
+                <div class="pj-location"><i class="atamisa-icon-map-pin-line"></i><a href="#">Seattle, Washington</a></div></div>
+              <div class="pj-content">
+                <h4 class="pj-title"><a href="project-details.html"><span>Premier Office Tower</span></a></h4>
+                <div class="pj-excerpt"><p>A tranquil contemporary home nestled in lush greenery, blending nature and refined design for a calm living retreat.</p></div>
+                <div class="pj-meta"><div class="pj-info"><div class="pj-info-item"><i class="atamisa-icon-bedroom"></i><span class="pj-info-value">8</span></div><div class="pj-info-item"><i class="atamisa-icon-bath"></i><span class="pj-info-value">6</span></div><div class="pj-info-item"><i class="atamisa-icon-car"></i><span class="pj-info-value">5</span></div><div class="pj-info-item"><i class="atamisa-icon-land-area"></i><span class="pj-info-value">1400 SQFT</span></div></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="pj-grid-item" data-id="the-coral-villa" data-type="apartment" data-location="chicago-illinois" data-budget="700k-2m">
+            <div class="pj-item pj-style-2">
+              <div class="pj-thumb"><img src="assets/images/original/projects/project_10.jpg" width="1300" height="867" alt="" decoding="async" srcset="assets/images/original/projects/project_10.jpg 1300w, assets/images/original/projects/project_10-300x200.jpg 300w, assets/images/original/projects/project_10-1024x683.jpg 1024w, assets/images/original/projects/project_10-768x512.jpg 768w" sizes="(max-width: 1300px) 100vw, 1300px">
+                <div class="pj-location"><i class="atamisa-icon-map-pin-line"></i><a href="#">Chicago, Illinois</a></div></div>
+              <div class="pj-content">
+                <h4 class="pj-title"><a href="project-details.html"><span>The Coral Villa</span></a></h4>
+                <div class="pj-excerpt"><p>A peaceful modern residence surrounded by vibrant gardens, uniting natural charm with elegant architectural style.</p></div>
+                <div class="pj-meta"><div class="pj-info"><div class="pj-info-item"><i class="atamisa-icon-bedroom"></i><span class="pj-info-value">4</span></div><div class="pj-info-item"><i class="atamisa-icon-bath"></i><span class="pj-info-value">4</span></div><div class="pj-info-item"><i class="atamisa-icon-car"></i><span class="pj-info-value">5</span></div><div class="pj-info-item"><i class="atamisa-icon-land-area"></i><span class="pj-info-value">1045 SQFT</span></div></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="pj-grid-item" data-id="apartment-building" data-type="apartment" data-location="denver-colorado" data-budget="500k-1-7m">
+            <div class="pj-item pj-style-2">
+              <div class="pj-thumb"><img src="assets/images/original/projects/project_9.jpg" width="1300" height="867" alt="" decoding="async" srcset="assets/images/original/projects/project_9.jpg 1300w, assets/images/original/projects/project_9-300x200.jpg 300w, assets/images/original/projects/project_9-1024x683.jpg 1024w, assets/images/original/projects/project_9-768x512.jpg 768w" sizes="(max-width: 1300px) 100vw, 1300px">
+                <div class="pj-location"><i class="atamisa-icon-map-pin-line"></i><a href="#">Denver, Colorado</a></div></div>
+              <div class="pj-content">
+                <h4 class="pj-title"><a href="project-details.html"><span>Apartment Building</span></a></h4>
+                <div class="pj-excerpt"><p>A harmonious modern home embraced by lush landscapes, merging organic beauty with sophisticated design for serene living.</p></div>
+                <div class="pj-meta"><div class="pj-info"><div class="pj-info-item"><i class="atamisa-icon-bedroom"></i><span class="pj-info-value">3</span></div><div class="pj-info-item"><i class="atamisa-icon-bath"></i><span class="pj-info-value">3</span></div><div class="pj-info-item"><i class="atamisa-icon-car"></i><span class="pj-info-value">2</span></div><div class="pj-info-item"><i class="atamisa-icon-land-area"></i><span class="pj-info-value">1000 SQFT</span></div></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="pj-grid-item" data-id="aurora-home" data-type="office" data-location="naples-florida" data-budget="400k-1-2m">
+            <div class="pj-item pj-style-2">
+              <div class="pj-thumb"><img src="assets/images/original/projects/project_8.jpg" width="1300" height="867" alt="" decoding="async" srcset="assets/images/original/projects/project_8.jpg 1300w, assets/images/original/projects/project_8-300x200.jpg 300w, assets/images/original/projects/project_8-1024x683.jpg 1024w, assets/images/original/projects/project_8-768x512.jpg 768w" sizes="(max-width: 1300px) 100vw, 1300px">
+                <div class="pj-location"><i class="atamisa-icon-map-pin-line"></i><a href="#">Naples, Florida</a></div></div>
+              <div class="pj-content">
+                <h4 class="pj-title"><a href="project-details.html"><span>Aurora Home</span></a></h4>
+                <div class="pj-excerpt"><p>A calm modern house set within rich gardens, combining natural surroundings and graceful design for peaceful living.</p></div>
+                <div class="pj-meta"><div class="pj-info"><div class="pj-info-item"><i class="atamisa-icon-bedroom"></i><span class="pj-info-value">5</span></div><div class="pj-info-item"><i class="atamisa-icon-bath"></i><span class="pj-info-value">5</span></div><div class="pj-info-item"><i class="atamisa-icon-car"></i><span class="pj-info-value">3</span></div><div class="pj-info-item"><i class="atamisa-icon-land-area"></i><span class="pj-info-value">1045 SQFT</span></div></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="pj-grid-item" data-id="residential-complex" data-type="industrial" data-location="miami-beach-florida" data-budget="500k-1-7m">
+            <div class="pj-item pj-style-2">
+              <div class="pj-thumb"><img src="assets/images/original/projects/project_7.jpg" width="1300" height="867" alt="" decoding="async" srcset="assets/images/original/projects/project_7.jpg 1300w, assets/images/original/projects/project_7-300x200.jpg 300w, assets/images/original/projects/project_7-1024x683.jpg 1024w, assets/images/original/projects/project_7-768x512.jpg 768w" sizes="(max-width: 1300px) 100vw, 1300px">
+                <div class="pj-location"><i class="atamisa-icon-map-pin-line"></i><a href="#">Miami Beach, Florida</a></div></div>
+              <div class="pj-content">
+                <h4 class="pj-title"><a href="project-details.html"><span>Residential Complex</span></a></h4>
+                <div class="pj-excerpt"><p>A serene contemporary residence enveloped by greenery, balancing natural beauty with refined design elements.</p></div>
+                <div class="pj-meta"><div class="pj-info"><div class="pj-info-item"><i class="atamisa-icon-bedroom"></i><span class="pj-info-value">8</span></div><div class="pj-info-item"><i class="atamisa-icon-bath"></i><span class="pj-info-value">6</span></div><div class="pj-info-item"><i class="atamisa-icon-car"></i><span class="pj-info-value">7</span></div><div class="pj-info-item"><i class="atamisa-icon-land-area"></i><span class="pj-info-value">1400 SQFT</span></div></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="pj-grid-item" data-id="eden-estate" data-type="residential" data-location="seattle-washington" data-budget="800k-2-2m">
+            <div class="pj-item pj-style-2">
+              <div class="pj-thumb"><img src="assets/images/original/projects/project_6.jpg" width="1300" height="867" alt="" decoding="async" srcset="assets/images/original/projects/project_6.jpg 1300w, assets/images/original/projects/project_6-300x200.jpg 300w, assets/images/original/projects/project_6-1024x683.jpg 1024w, assets/images/original/projects/project_6-768x512.jpg 768w" sizes="(max-width: 1300px) 100vw, 1300px">
+                <div class="pj-location"><i class="atamisa-icon-map-pin-line"></i><a href="#">Seattle, Washington</a></div></div>
+              <div class="pj-content">
+                <h4 class="pj-title"><a href="project-details.html"><span>Eden Estate</span></a></h4>
+                <div class="pj-excerpt"><p>A modern home in a tranquil garden setting, fusing elegant architecture with the soothing presence of nature.</p></div>
+                <div class="pj-meta"><div class="pj-info"><div class="pj-info-item"><i class="atamisa-icon-bedroom"></i><span class="pj-info-value"></span></div><div class="pj-info-item"><i class="atamisa-icon-bath"></i><span class="pj-info-value">6</span></div><div class="pj-info-item"><i class="atamisa-icon-car"></i><span class="pj-info-value">5</span></div><div class="pj-info-item"><i class="atamisa-icon-land-area"></i><span class="pj-info-value">1245 SQFT</span></div></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="pj-grid-item" data-id="office-building" data-type="building" data-location="chicago-illinois" data-budget="400k-1-2m">
+            <div class="pj-item pj-style-2">
+              <div class="pj-thumb"><img src="assets/images/original/projects/project_5.jpg" width="1300" height="867" alt="" decoding="async" srcset="assets/images/original/projects/project_5.jpg 1300w, assets/images/original/projects/project_5-300x200.jpg 300w, assets/images/original/projects/project_5-1024x683.jpg 1024w, assets/images/original/projects/project_5-768x512.jpg 768w" sizes="(max-width: 1300px) 100vw, 1300px">
+                <div class="pj-location"><i class="atamisa-icon-map-pin-line"></i><a href="#">Chicago, Illinois</a></div></div>
+              <div class="pj-content">
+                <h4 class="pj-title"><a href="project-details.html"><span>Office Building</span></a></h4>
+                <div class="pj-excerpt"><p>A contemporary home immersed in greenery, thoughtfully designed to blend natural beauty and peaceful living.</p></div>
+                <div class="pj-meta"><div class="pj-info"><div class="pj-info-item"><i class="atamisa-icon-bedroom"></i><span class="pj-info-value">8</span></div><div class="pj-info-item"><i class="atamisa-icon-bath"></i><span class="pj-info-value">8</span></div><div class="pj-info-item"><i class="atamisa-icon-car"></i><span class="pj-info-value">8</span></div><div class="pj-info-item"><i class="atamisa-icon-land-area"></i><span class="pj-info-value">1400 SQFT</span></div></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="pj-grid-item" data-id="luxury-apartment" data-type="building" data-location="los-angeles-california" data-budget="700k-2m">
+            <div class="pj-item pj-style-2">
+              <div class="pj-thumb"><img src="assets/images/original/projects/project_4.jpg" width="1300" height="867" alt="" decoding="async" srcset="assets/images/original/projects/project_4.jpg 1300w, assets/images/original/projects/project_4-300x200.jpg 300w, assets/images/original/projects/project_4-1024x683.jpg 1024w, assets/images/original/projects/project_4-768x512.jpg 768w" sizes="(max-width: 1300px) 100vw, 1300px">
+                <div class="pj-location"><i class="atamisa-icon-map-pin-line"></i><a href="#">Los Angeles, California</a></div></div>
+              <div class="pj-content">
+                <h4 class="pj-title"><a href="project-details.html"><span>Luxury Apartment</span></a></h4>
+                <div class="pj-excerpt"><p>A serene modern residence framed by lush gardens, offering a perfect balance of nature and elegant design.</p></div>
+                <div class="pj-meta"><div class="pj-info"><div class="pj-info-item"><i class="atamisa-icon-bedroom"></i><span class="pj-info-value">5</span></div><div class="pj-info-item"><i class="atamisa-icon-bath"></i><span class="pj-info-value">5</span></div><div class="pj-info-item"><i class="atamisa-icon-car"></i><span class="pj-info-value">3</span></div><div class="pj-info-item"><i class="atamisa-icon-land-area"></i><span class="pj-info-value">1000 SQFT</span></div></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="pj-grid-item" data-id="residential-building" data-type="apartment" data-location="chicago-illinois" data-budget="500k-1-7m">
+            <div class="pj-item pj-style-2">
+              <div class="pj-thumb"><img src="assets/images/original/projects/project_3.jpg" width="1300" height="867" alt="" decoding="async" srcset="assets/images/original/projects/project_3.jpg 1300w, assets/images/original/projects/project_3-300x200.jpg 300w, assets/images/original/projects/project_3-1024x683.jpg 1024w, assets/images/original/projects/project_3-768x512.jpg 768w" sizes="(max-width: 1300px) 100vw, 1300px">
+                <div class="pj-location"><i class="atamisa-icon-map-pin-line"></i><a href="#">Chicago, Illinois</a></div></div>
+              <div class="pj-content">
+                <h4 class="pj-title"><a href="project-details.html"><span>Residential Building</span></a></h4>
+                <div class="pj-excerpt"><p>A calm and modern home set among vibrant gardens, creating a refined and peaceful living environment.</p></div>
+                <div class="pj-meta"><div class="pj-info"><div class="pj-info-item"><i class="atamisa-icon-bedroom"></i><span class="pj-info-value">5</span></div><div class="pj-info-item"><i class="atamisa-icon-bath"></i><span class="pj-info-value">5</span></div><div class="pj-info-item"><i class="atamisa-icon-car"></i><span class="pj-info-value">5</span></div><div class="pj-info-item"><i class="atamisa-icon-land-area"></i><span class="pj-info-value">1245 SQFT</span></div></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="pj-grid-item" data-id="golden-leaf-house" data-type="building" data-location="denver-colorado" data-budget="400k-1-2m">
+            <div class="pj-item pj-style-2">
+              <div class="pj-thumb"><img src="assets/images/original/projects/project_2.jpg" width="1300" height="867" alt="" decoding="async" srcset="assets/images/original/projects/project_2.jpg 1300w, assets/images/original/projects/project_2-300x200.jpg 300w, assets/images/original/projects/project_2-1024x683.jpg 1024w, assets/images/original/projects/project_2-768x512.jpg 768w" sizes="(max-width: 1300px) 100vw, 1300px">
+                <div class="pj-location"><i class="atamisa-icon-map-pin-line"></i><a href="#">Denver, Colorado</a></div></div>
+              <div class="pj-content">
+                <h4 class="pj-title"><a href="project-details.html"><span>Golden Leaf House</span></a></h4>
+                <div class="pj-excerpt"><p>A serene modern sanctuary surrounded by lush gardens, seamlessly blending natural beauty with elegant contemporary design.</p></div>
+                <div class="pj-meta"><div class="pj-info"><div class="pj-info-item"><i class="atamisa-icon-bedroom"></i><span class="pj-info-value">6</span></div><div class="pj-info-item"><i class="atamisa-icon-bath"></i><span class="pj-info-value">6</span></div><div class="pj-info-item"><i class="atamisa-icon-car"></i><span class="pj-info-value">8</span></div><div class="pj-info-item"><i class="atamisa-icon-land-area"></i><span class="pj-info-value">1200 SQFT</span></div></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="pj-grid-item" data-id="business-center" data-type="office" data-location="los-angeles-california" data-budget="400k-1-2m">
+            <div class="pj-item pj-style-2">
+              <div class="pj-thumb"><img src="assets/images/original/projects/project_1.jpg" width="1300" height="867" alt="" decoding="async" srcset="assets/images/original/projects/project_1.jpg 1300w, assets/images/original/projects/project_1-300x200.jpg 300w, assets/images/original/projects/project_1-1024x683.jpg 1024w, assets/images/original/projects/project_1-768x512.jpg 768w" sizes="(max-width: 1300px) 100vw, 1300px">
+                <div class="pj-location"><i class="atamisa-icon-map-pin-line"></i><a href="#">Los Angeles, California</a></div></div>
+              <div class="pj-content">
+                <h4 class="pj-title"><a href="project-details.html"><span>Business Center</span></a></h4>
+                <div class="pj-excerpt"><p>A tranquil modern home embraced by lush gardens, gracefully combining natural beauty with elegant contemporary living.</p></div>
+                <div class="pj-meta"><div class="pj-info"><div class="pj-info-item"><i class="atamisa-icon-bedroom"></i><span class="pj-info-value">4</span></div><div class="pj-info-item"><i class="atamisa-icon-bath"></i><span class="pj-info-value">4</span></div><div class="pj-info-item"><i class="atamisa-icon-car"></i><span class="pj-info-value">6</span></div><div class="pj-info-item"><i class="atamisa-icon-land-area"></i><span class="pj-info-value">1300 SQFT</span></div></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pj-empty" hidden>
+          <h2 class="pj-empty-title">Nothing Found</h2>
+          <p>It seems we can’t find what you’re looking for.</p>
+        </div>
+
+        <nav class="pj-pagination" aria-label="Projects pages">
+          <ul class="page-numbers">
+            <li><span aria-current="page" class="page-numbers current">1</span></li>
+            <li><a class="page-numbers" href="gallery.html?paged=2">2</a></li>
+            <li><a class="next page-numbers" href="gallery.html?paged=2" aria-label="Next page"></a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<!-- ===== Shared footer: same markup as components/footer.html ===== -->
+<!-- Footer (reference: Elementor template 76). -->
+<footer class="site-footer" data-ref="07b7dcd">
+  <div class="footer-overlay"></div>
+  <div class="footer-inner">
+    <div class="footer-marquee at-scrolling" data-ref="54d911d" data-speed="100">
+      <div class="scrolling-wrapper"><div class="scrolling-inner">
+        <div class="scrolling-item"><div class="scrolling-title"><a href="#" title="Grow your real estate business"><span>Grow your real estate business</span></a></div></div><div class="scrolling-item"><div class="scrolling-icon"><i class="atamisa-icon-asterisk-1"></i></div></div>
+      </div></div>
+    </div>
+
+    <div class="footer-card" data-ref="footer-card">
+      <div class="footer-brand" data-ref="235a961">
+        <a class="footer-logo" href="index.html" data-ref="1881623"><img src="assets/images/original/brand/logo.svg" width="164" height="36" alt="Atamisa"></a>
+        <p class="footer-follow" data-ref="7ac2bd9">Follow us:</p>
+        <div class="footer-social" data-ref="9cef87f">
+          <a href="#" aria-label="Facebook"><img src="assets/icons/original/facebook-f.svg" alt=""></a>
+          <a href="#" aria-label="X"><img src="assets/icons/original/x-twitter.svg" alt=""></a>
+          <a href="#" aria-label="Instagram"><img src="assets/icons/original/instagram.svg" alt=""></a>
+          <a href="#" aria-label="Pinterest"><i class="atamisa-icon-pinterest"></i></a>
+        </div>
+        <p class="footer-copy" data-ref="998f0e8">Copyright © 2026 <a href="#">Atamisa</a>. All rights reserved</p>
+        <p class="footer-copy" data-ref="abd4c46">Template Designed by <a href="#">Opal_WP</a></p>
+      </div>
+      <div class="footer-columns" data-ref="2f2d2ba">
+          <div class="footer-links">
+            <h4 class="footer-links-title"><img class="footer-square" src="assets/icons/original/square.svg" alt="" aria-hidden="true"><span>Quick links</span></h4>
+            <ul><li><a href="about.html">Overview</a></li><li><a href="#">Features</a></li><li><a href="#">Solutions</a></li><li><a href="#">Tutorials</a></li><li><a href="#">Pricing</a></li></ul>
+          </div>
+          <div class="footer-links">
+            <h4 class="footer-links-title"><img class="footer-square" src="assets/icons/original/square.svg" alt="" aria-hidden="true"><span>company</span></h4>
+            <ul><li><a href="about.html">About Us</a></li><li><a href="#">Careers</a></li><li><a href="blog.html">News</a></li><li><a href="#">Media Kit</a></li><li><a href="contact.html">Contact</a></li></ul>
+          </div>
+          <div class="footer-links">
+            <h4 class="footer-links-title"><img class="footer-square" src="assets/icons/original/square.svg" alt="" aria-hidden="true"><span>Resources</span></h4>
+            <ul><li><a href="blog.html">Blog</a></li><li><a href="#">Help Center</a></li><li><a href="#">Tutorials</a></li><li><a href="#">Support</a></li><li><a href="#">Services</a></li></ul>
+          </div>
+          <div class="footer-links">
+            <h4 class="footer-links-title"><img class="footer-square" src="assets/icons/original/square.svg" alt="" aria-hidden="true"><span>Collaborate</span></h4>
+            <ul><li><a href="#">Partners</a></li><li><a href="#">Partners Program</a></li><li><a href="#">Affiliate Program</a></li><li><a href="#">Community</a></li><li><a href="#">HR Partner Program</a></li></ul>
+          </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<a href="#" class="scrollup" aria-label="Scroll to top"><i class="atamisa-icon-arrow-up"></i></a>
+<!-- ===== end shared component ===== -->
+</div>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/vendor/swiper-bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

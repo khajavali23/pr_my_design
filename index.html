@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Atamisa – Real Estate Agency</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/vendor/swiper-bundle.min.css">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="assets/fonts/atamisa-icon/atamisa-icon.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="home">
+<div id="page" class="site">
+<!-- ===== Shared header: same markup as components/header.html ===== -->
+<!-- Header (reference: Elementor template 1740). Transparent, absolutely positioned over the first section; not sticky. -->
+<header class="site-header" data-ref="header">
+  <div class="header-inner">
+    <div class="header-brand" data-ref="be5a835">
+      <a class="site-logo" href="index.html" data-ref="bfbc265" aria-label="Atamisa home"><img src="assets/images/original/brand/logo.svg" width="164" height="36" alt="Atamisa"></a>
+    </div>
+
+    <nav class="main-navigation" data-ref="5025608" aria-label="Primary">
+      <ul class="menu">
+        <li class="menu-item menu-item-has-mega current-menu-item">
+          <a href="index.html"><span class="hover-text" data-name="Home"><span>Home</span></span></a>
+          <div class="mega-menu" data-ref="5086">
+            <div class="mega-menu-inner">
+              <a class="mega-item" href="index.html">
+                <span class="mega-thumb"><img src="assets/images/original/megamenu/menu_h1.jpg" width="410" height="460" alt=""></span>
+                <span class="mega-title">Homepage 01</span>
+              </a>
+              <a class="mega-item" href="#">
+                <span class="mega-thumb"><img src="assets/images/original/megamenu/menu_h2.jpg" width="410" height="460" alt=""></span>
+                <span class="mega-title">Homepage 02</span>
+              </a>
+              <a class="mega-item" href="#">
+                <span class="mega-thumb"><img src="assets/images/original/megamenu/menu_h3.jpg" width="410" height="460" alt=""></span>
+                <span class="mega-title">Homepage 03</span>
+              </a>
+              <a class="mega-item" href="#">
+                <span class="mega-thumb"><img src="assets/images/original/megamenu/menu_h4.jpg" width="410" height="460" alt=""></span>
+                <span class="mega-title">Homepage 04</span>
+              </a>
+            </div>
+          </div>
+        </li>
+        <li class="menu-item menu-item-has-children">
+          <a href="#"><span class="hover-text" data-name="Pages"><span>Pages</span></span></a>
+          <ul class="sub-menu">
+            <li><a href="about.html"><span>About Us</span></a></li>
+            <li><a href="#"><span>Our Team</span></a></li>
+            <li><a href="#"><span>Team Single</span></a></li>
+            <li><a href="#"><span>Pricing Plan</span></a></li>
+            <li><a href="#"><span>FAQs Page</span></a></li>
+            <li><a href="#"><span>404 Error Page</span></a></li>
+          </ul>
+        </li>
+        <li class="menu-item menu-item-has-children">
+          <a href="business.html"><span class="hover-text" data-name="Services"><span>Services</span></span></a>
+          <ul class="sub-menu">
+            <li><a href="business.html"><span>Services Style 01</span></a></li>
+            <li><a href="#"><span>Services Style 02</span></a></li>
+            <li><a href="#"><span>Services Style 03</span></a></li>
+            <li><a href="#"><span>Service Details</span></a></li>
+          </ul>
+        </li>
+        <li class="menu-item menu-item-has-children">
+          <a href="projects.html"><span class="hover-text" data-name="Projects"><span>Projects</span></span></a>
+          <ul class="sub-menu">
+            <li><a href="projects.html"><span>Projects Style 01</span></a></li>
+            <li><a href="gallery.html"><span>Projects Style 02</span></a></li>
+            <li><a href="project-details.html"><span>Project Details</span></a></li>
+          </ul>
+        </li>
+        <li class="menu-item menu-item-has-children">
+          <a href="blog.html"><span class="hover-text" data-name="Blog"><span>Blog</span></span></a>
+          <ul class="sub-menu">
+            <li><a href="blog.html"><span>Blog Standard</span></a></li>
+            <li><a href="#"><span>Blog Grid</span></a></li>
+            <li><a href="#"><span>Blog List</span></a></li>
+            <li><a href="blog-details.html"><span>Single Blog</span></a></li>
+          </ul>
+        </li>
+        <li class="menu-item">
+          <a href="contact.html"><span class="hover-text" data-name="Contact"><span>Contact</span></span></a>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="header-actions" data-ref="793d335">
+      <div class="header-phone" data-ref="df69dcd">
+        <a class="header-phone-icon" href="tel:+1890123456" tabindex="-1" aria-hidden="true"><i class="atamisa-icon-phone"></i></a>
+        <a class="header-phone-text" href="tel:+1890123456">Call us: <b>+1890 123 456</b></a>
+      </div>
+      <div class="header-cta" data-ref="d4b84f9">
+        <a class="at-button" href="contact.html"><span class="at-button-text">get in touch</span><span class="at-button-icon"><span class="icon-hover"><i class="atamisa-icon-arrow-right-up"></i></span><span class="icon-default"><i class="atamisa-icon-arrow-right-up"></i></span></span></a>
+      </div>
+      <button class="menu-toggle" type="button" data-ref="6a6c4f4" aria-controls="mobileNav" aria-label="Open menu"><i class="atamisa-icon-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+
+<!-- Mobile drawer (theme: .atamisa-mobile-nav, toggled by html.mobile-nav-active). Sub-menu toggles are injected by main.js. -->
+<div class="atamisa-mobile-nav" id="mobileNav" aria-label="Mobile menu">
+  <div class="menu-scroll-mobile">
+    <div class="site-branding"><a href="index.html"><img src="assets/images/original/brand/logo.svg" width="164" height="36" alt="Atamisa"></a></div>
+    <a href="#" class="mobile-nav-close" aria-label="Close menu"><i class="atamisa-icon-times"></i></a>
+    <nav class="mobile-navigation" aria-label="Mobile Navigation">
+      <ul class="menu">
+        <li class="menu-item menu-item-has-children current-menu-item"><a href="index.html">Home</a>
+          <ul class="sub-menu"><li class="menu-item current-menu-item"><a href="index.html">Home 1</a></li><li class="menu-item"><a href="#">Home 2</a></li><li class="menu-item"><a href="#">Home 3</a></li><li class="menu-item"><a href="#">Home 4</a></li></ul></li>
+        <li class="menu-item menu-item-has-children"><a href="#">Pages</a>
+          <ul class="sub-menu"><li class="menu-item"><a href="about.html">About Us</a></li><li class="menu-item"><a href="#">Our Team</a></li><li class="menu-item"><a href="#">Team Single</a></li><li class="menu-item"><a href="#">Pricing Plan</a></li><li class="menu-item"><a href="#">FAQs Page</a></li><li class="menu-item"><a href="#">404 Error Page</a></li></ul></li>
+        <li class="menu-item menu-item-has-children"><a href="business.html">Services</a>
+          <ul class="sub-menu"><li class="menu-item"><a href="business.html">Services Style 01</a></li><li class="menu-item"><a href="#">Services Style 02</a></li><li class="menu-item"><a href="#">Services Style 03</a></li><li class="menu-item"><a href="#">Service Details</a></li></ul></li>
+        <li class="menu-item menu-item-has-children"><a href="projects.html">Projects</a>
+          <ul class="sub-menu"><li class="menu-item"><a href="projects.html">Projects Style 01</a></li><li class="menu-item"><a href="gallery.html">Projects Style 02</a></li><li class="menu-item"><a href="project-details.html">Project Details</a></li></ul></li>
+        <li class="menu-item menu-item-has-children"><a href="blog.html">Blog</a>
+          <ul class="sub-menu"><li class="menu-item"><a href="blog.html">Blog Standard</a></li><li class="menu-item"><a href="#">Blog Grid</a></li><li class="menu-item"><a href="#">Blog List</a></li><li class="menu-item"><a href="blog-details.html">Single Blog</a></li></ul></li>
+        <li class="menu-item"><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</div>
+<div class="atamisa-overlay"></div>
+<!-- ===== end shared component ===== -->
+
+<main id="main" class="site-main">
+  <!-- S1 HERO -->
+  <section class="at-section hero" id="hero" data-ref="20d9778" style="background-image:url('assets/images/original/hero/h1_bg-1.jpg')">
+    <div class="at-overlay"></div>
+    <div class="hero-inner">
+      <div><div class="at-eyebrow " data-ref="7689bf2" data-anim="opalMoveLeft"><i class="atamisa-icon-square-1"></i><span>Modern homes for modern life</span></div></div>
+      <h1 class="hero-title" data-ref="0cbc083" data-anim="opalMoveLeft">Discover your dream property</h1>
+      <div class="hero-row" data-ref="08ccc64">
+        <div class="hero-video" data-ref="b563835" data-anim="opalMoveLeft" style="background-image:url('assets/images/original/hero/h1_bg-video.jpg')">
+          <a class="video-popup-btn" href="https://www.youtube.com/watch?v=p3jDfKvp8p4" data-video="p3jDfKvp8p4" role="button" aria-label="Play video" data-ref="1f0e34c"><i class="atamisa-icon-play"></i></a>
+        </div>
+        <div class="hero-text" data-ref="f197327" data-anim="opalMoveLeft"><p>Explore homes, offices, and rentals with ease. We connects you with properties that match your lifestyle and needs.</p></div>
+      </div>
+      <div class="hero-bottom" data-ref="06cff62" data-anim="opalMoveUp">
+        <div class="hero-contact" data-ref="514e647"><p>We are here: 39 Division St, New York</p><p>Email us: <a href="mailto:support@example.com">support@example.com</a></p></div>
+        <div class="at-counter hero-counter" data-ref="f599005">
+          <div class="at-counter-number-wrapper"><span class="at-counter-number" data-to="895" data-duration="2000">0</span><span class="at-counter-suffix">+</span></div>
+          <div class="at-counter-title">Property Listed</div>
+        </div>
+      </div>
+    </div>
+    <div class="magnetic-wrap" data-ref="555234d" data-anim="opalScaleUp" data-anim-speed="normal">
+        <div class="movingButton"><a class="magnetic-button" href="#" aria-label="Our services"><i class="atamisa-icon-arrow-right"></i></a></div>
+      </div>
+  </section>
+  <!-- S2 ABOUT -->
+  <section class="at-section about" id="about" data-ref="e300fa8">
+    <div class="at-container">
+      <div class="section-head ">
+        <div class="at-eyebrow " data-ref="3fcb9cb" data-anim="opalMoveLeft"><i class="atamisa-icon-square-1"></i><span>About the Property</span></div>
+        <div class="section-head-title">
+          <h2 class="at-h2" data-ref="ba3f314" data-anim="opalMoveLeft">Innovating Property Solutions Together</h2>
+        </div>
+        <div class="at-button-wrap section-head-button" data-ref="5426726" data-anim="opalMoveRight"><a class="at-button" href="about.html"><span class="at-button-text">More about us</span><span class="at-button-icon"><span class="icon-hover"><i class="atamisa-icon-arrow-right-up"></i></span><span class="icon-default"><i class="atamisa-icon-arrow-right-up"></i></span></span></a></div>
+      </div>
+      <div class="about-grid" data-ref="8644e32" data-anim="opalMoveUp">
+        <div class="about-cell about-cell-1">
+          <div class="icon-box about-box" data-ref="c8eac09">
+            <div class="icon-box-icon"><i class="atamisa-icon-villa"></i></div>
+            <div class="icon-box-content"><h3 class="icon-box-title">Our Mission</h3><p class="icon-box-description">Deliver trusted real estate solutions focused on client success, innovation, and sustainable growth.</p></div>
+          </div>
+        </div>
+        <div class="about-cell about-cell-2">
+          <div class="icon-box about-box" data-ref="4124349">
+            <div class="icon-box-icon"><i class="atamisa-icon-target"></i></div>
+            <div class="icon-box-content"><h3 class="icon-box-title">Our Vision</h3><p class="icon-box-description">Redefine modern living through innovation, quality, and meaningful property experiences.</p></div>
+          </div>
+        </div>
+        <div class="about-cell about-cell-3">
+          <div class="icon-box about-box" data-ref="51907c5">
+            <div class="icon-box-icon"><i class="atamisa-icon-diamond"></i></div>
+            <div class="icon-box-content"><h3 class="icon-box-title">Our Value</h3><p class="icon-box-description">Uphold integrity, professionalism, and dedication in every service to exceed client expectations.</p></div>
+          </div>
+        </div>
+        <div class="about-cell about-cell-1"><div class="about-image" data-ref="d572e92"><img src="assets/images/original/about/h1_img-1.jpg" alt="" loading="lazy"></div></div>
+        <div class="about-cell about-cell-2"><div class="about-image" data-ref="d45775d"><img src="assets/images/original/about/h1_img-2.jpg" alt="" loading="lazy"></div></div>
+        <div class="about-cell about-cell-3"><div class="about-image" data-ref="dddc2d9"><img src="assets/images/original/about/h1_img-3.jpg" alt="" loading="lazy"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 STATS + PROJECTS HEAD -->
+  <section class="at-section stats" id="stats" data-ref="744bdb4" style="background-image:url('assets/images/original/stats/h1_bg-2.jpg')">
+    <div class="at-overlay"></div>
+    <div class="at-container">
+      <div class="stats-grid">
+        <div class="stat-card" data-ref="b722531" data-anim="opalMoveUp">
+          <div class="at-eyebrow stat-label" data-ref="f62d76d"><i class="atamisa-icon-square-1"></i><span>Property deliver</span></div>
+          <div class="at-counter stat-counter" data-ref="13bea2d"><div class="at-counter-number-wrapper"><span class="at-counter-number" data-to="985" data-duration="2000">0</span><span class="at-counter-suffix">+</span></div></div>
+        </div>
+        <div class="stat-card" data-ref="7cae5ad" data-anim="opalMoveUp" data-delay="50">
+          <div class="at-eyebrow stat-label" data-ref="a95de7a"><i class="atamisa-icon-square-1"></i><span>Total agents</span></div>
+          <div class="at-counter stat-counter" data-ref="0c3381b"><div class="at-counter-number-wrapper"><span class="at-counter-number" data-to="90" data-duration="2000">0</span><span class="at-counter-suffix">+</span></div></div>
+        </div>
+        <div class="stat-card" data-ref="abce1f4" data-anim="opalMoveUp" data-delay="100">
+          <div class="at-eyebrow stat-label" data-ref="8070c0c"><i class="atamisa-icon-square-1"></i><span>Happy clients</span></div>
+          <div class="at-counter stat-counter" data-ref="37e5883"><div class="at-counter-number-wrapper"><span class="at-counter-number" data-to="65" data-duration="2000">0</span><span class="at-counter-suffix">K+</span></div></div>
+        </div>
+      </div>
+      <div class="section-head is-dark">
+        <div class="at-eyebrow " data-ref="0c72cc4" data-anim="opalMoveLeft"><i class="atamisa-icon-square-1"></i><span>Highlighted Real Projects</span></div>
+        <div class="section-head-title">
+          <h2 class="at-h2" data-ref="3923722" data-anim="opalMoveLeft">Discover Our Ongoing Developments</h2>
+        </div>
+        <div class="at-button-wrap section-head-button" data-ref="ff16022" data-anim="opalMoveRight"><a class="at-button" href="projects.html"><span class="at-button-text">view all projects</span><span class="at-button-icon"><span class="icon-hover"><i class="atamisa-icon-arrow-right-up"></i></span><span class="icon-default"><i class="atamisa-icon-arrow-right-up"></i></span></span></a></div>
+      </div>
+    </div>
+  </section>
+  <!-- S4 PROJECTS -->
+  <section class="at-section projects" id="projects" data-ref="e7f6016">
+    <div class="at-container">
+      <div class="projects-list" data-ref="f4b0bd9" data-anim="opalMoveUp">
+        <div class="project-item active">
+          <h3 class="project-title"><span class="number">/ 01 /</span><span class="title-text">The Palm Residence</span><i class="atamisa-icon-arrow-down"></i></h3>
+          <div class="project-content">
+            <div class="project-content-wrap">
+              <div class="project-content-inner">
+                <div class="project-location"><i class="atamisa-icon-map-pin-line"></i><a href="projects.html">Chicago, Illinois</a></div>
+                <div class="project-excerpt"><p>A serene modern home surrounded by lush gardens, combining natural beauty with elegant design for a truly peaceful living experience.</p></div>
+                <div class="features-list-wrap">
+                  <div class="features-text">Property Features:</div>
+                  <ul class="features-list"><li><span>New Windows</span></li><li><span>Open Concept Living</span></li><li><span>Smart Home Integration</span></li><li><span>Flooring Update</span></li></ul>
+                </div>
+                <div class="project-bottom">
+                  <div class="project-budget">$400k – $1.2M</div>
+                  <a class="link-button project-link" href="project-details.html"><span>Learn More</span><span class="at-button-icon"><span class="icon-default"><i class="atamisa-icon-arrow-right-up"></i></span><span class="icon-hover"><i class="atamisa-icon-arrow-right-up"></i></span></span></a>
+                </div>
+              </div>
+              <div class="project-thumbnail"><img src="assets/images/original/projects/project_16.jpg" width="1300" height="867" alt="" loading="lazy"></div>
+            </div>
+          </div>
+        </div>
+        <div class="project-item">
+          <h3 class="project-title"><span class="number">/ 02 /</span><span class="title-text">Lakeview Villa</span><i class="atamisa-icon-arrow-down"></i></h3>
+          <div class="project-content">
+            <div class="project-content-wrap">
+              <div class="project-content-inner">
+                <div class="project-location"><i class="atamisa-icon-map-pin-line"></i><a href="projects.html">Denver, Colorado</a></div>
+                <div class="project-excerpt"><p>Overlooking a tranquil lake, this villa offers open spaces, floor-to-ceiling windows, and a perfect blend of comfort and sophistication.</p></div>
+                <div class="features-list-wrap">
+                  <div class="features-text">Property Features:</div>
+                  <ul class="features-list"><li><span>New Windows</span></li><li><span>Open Concept Living</span></li><li><span>Smart Home Integration</span></li><li><span>Flooring Update</span></li></ul>
+                </div>
+                <div class="project-bottom">
+                  <div class="project-budget">$500k – $1.7M</div>
+                  <a class="link-button project-link" href="project-details.html"><span>Learn More</span><span class="at-button-icon"><span class="icon-default"><i class="atamisa-icon-arrow-right-up"></i></span><span class="icon-hover"><i class="atamisa-icon-arrow-right-up"></i></span></span></a>
+                </div>
+              </div>
+              <div class="project-thumbnail"><img src="assets/images/original/projects/project_15.jpg" width="1300" height="867" alt="" loading="lazy"></div>
+            </div>
+          </div>
+        </div>
+        <div class="project-item">
+          <h3 class="project-title"><span class="number">/ 03 /</span><span class="title-text">The Orchid House</span><i class="atamisa-icon-arrow-down"></i></h3>
+          <div class="project-content">
+            <div class="project-content-wrap">
+              <div class="project-content-inner">
+                <div class="project-location"><i class="atamisa-icon-map-pin-line"></i><a href="projects.html">Los Angeles, California</a></div>
+                <div class="project-excerpt"><p>Inspired by northern lights, this bright and airy space invites warmth, creativity, and calm living in the vibrant city of Seattle.</p></div>
+                <div class="features-list-wrap">
+                  <div class="features-text">Property Features:</div>
+                  <ul class="features-list"><li><span>New Windows</span></li><li><span>Open Concept Living</span></li><li><span>Smart Home Integration</span></li><li><span>Flooring Update</span></li></ul>
+                </div>
+                <div class="project-bottom">
+                  <div class="project-budget">$600k – $1.9M</div>
+                  <a class="link-button project-link" href="project-details.html"><span>Learn More</span><span class="at-button-icon"><span class="icon-default"><i class="atamisa-icon-arrow-right-up"></i></span><span class="icon-hover"><i class="atamisa-icon-arrow-right-up"></i></span></span></a>
+                </div>
+              </div>
+              <div class="project-thumbnail"><img src="assets/images/original/projects/project_14.jpg" width="1300" height="867" alt="" loading="lazy"></div>
+            </div>
+          </div>
+        </div>
+        <div class="project-item">
+          <h3 class="project-title"><span class="number">/ 04 /</span><span class="title-text">Mixed-Use Development</span><i class="atamisa-icon-arrow-down"></i></h3>
+          <div class="project-content">
+            <div class="project-content-wrap">
+              <div class="project-content-inner">
+                <div class="project-location"><i class="atamisa-icon-map-pin-line"></i><a href="projects.html">Miami Beach, Florida</a></div>
+                <div class="project-excerpt"><p>A luxurious retreat in the heart of Los Angeles, where modern architecture meets tropical vibes and seamless indoor–outdoor living.</p></div>
+                <div class="features-list-wrap">
+                  <div class="features-text">Property Features:</div>
+                  <ul class="features-list"><li><span>New Windows</span></li><li><span>Open Concept Living</span></li><li><span>Smart Home Integration</span></li><li><span>Flooring Update</span></li></ul>
+                </div>
+                <div class="project-bottom">
+                  <div class="project-budget">$700k – $2M</div>
+                  <a class="link-button project-link" href="project-details.html"><span>Learn More</span><span class="at-button-icon"><span class="icon-default"><i class="atamisa-icon-arrow-right-up"></i></span><span class="icon-hover"><i class="atamisa-icon-arrow-right-up"></i></span></span></a>
+                </div>
+              </div>
+              <div class="project-thumbnail"><img src="assets/images/original/projects/project_13.jpg" width="1300" height="867" alt="" loading="lazy"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- S5 WHY CHOOSE US -->
+  <section class="at-section why" id="why" data-ref="85f29c7">
+    <div class="at-container">
+      <div class="section-head ">
+        <div class="at-eyebrow " data-ref="8754de0" data-anim="opalMoveLeft"><i class="atamisa-icon-square-1"></i><span>Why choose us</span></div>
+        <div class="section-head-title">
+          <h2 class="at-h2" data-ref="58bba47" data-anim="opalMoveLeft">Get more value out of your properties</h2>
+        </div>
+        <div class="at-button-wrap section-head-button" data-ref="0ff7d3a" data-anim="opalMoveRight"><a class="at-button" href="about.html"><span class="at-button-text">join us now</span><span class="at-button-icon"><span class="icon-hover"><i class="atamisa-icon-arrow-right-up"></i></span><span class="icon-default"><i class="atamisa-icon-arrow-right-up"></i></span></span></a></div>
+      </div>
+      <div class="why-body">
+        <div class="why-image" data-ref="480d495" data-anim="opalMoveLeft" style="background-image:url('assets/images/original/why-us/h1_bg-3.jpg')"></div>
+        <div class="why-list" data-ref="5cd3893" data-anim="opalMoveRight">
+          <div class="why-row">
+            <img class="why-circle" src="assets/icons/original/circle.svg" alt="" aria-hidden="true">
+            <div class="why-box" data-ref="4d18faa"><i class="atamisa-icon-trusted"></i><h3 class="why-title">Trusted Experts</h3></div>
+            <div class="why-text" data-ref="73007a2"><p>We understand energy isn’t your primary business. As your advocate and consultant, we’ll help you craft</p></div>
+          </div>
+          <div class="why-row">
+            <img class="why-circle" src="assets/icons/original/circle.svg" alt="" aria-hidden="true">
+            <div class="why-box" data-ref="983e2ed"><i class="atamisa-icon-vision"></i><h3 class="why-title">Long Term Vision</h3></div>
+            <div class="why-text" data-ref="40698a9"><p>Long lasting energy infrastructure demands a long term partner. We provide full service full lifecycle</p></div>
+          </div>
+          <div class="why-row">
+            <img class="why-circle" src="assets/icons/original/circle.svg" alt="" aria-hidden="true">
+            <div class="why-box" data-ref="c70f644"><i class="atamisa-icon-relationship"></i><h3 class="why-title">Relationship Focused</h3></div>
+            <div class="why-text" data-ref="6765bb7"><p>We’re focused on delivering a transparent, industry leading client experience. Success for us means</p></div>
+          </div>
+          <div class="why-row">
+            <img class="why-circle" src="assets/icons/original/circle.svg" alt="" aria-hidden="true">
+            <div class="why-box" data-ref="00ad3e2"><i class="atamisa-icon-oriented"></i><h3 class="why-title">Outcome Oriented</h3></div>
+            <div class="why-text" data-ref="269e89f"><p>Maximizing your value capture requires that we sweat the details. We’re myopically focused on</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- S6 VIDEO / MARQUEE -->
+  <section class="at-section video-intro" id="video" data-ref="be8a9d8" style="background-image:url('assets/images/original/video/h1_bg-video2.jpg')">
+    <!-- Background video (reference: YouTube FBVBsZzLlR0, muted loop, plays on mobile). The section image is the fallback. -->
+    <div class="bg-video" data-youtube="FBVBsZzLlR0" aria-hidden="true"></div>
+    <div class="at-overlay"></div>
+    <div class="video-center" data-ref="869ad99">
+      <div><div class="at-eyebrow is-center" data-ref="83f4864" data-anim="opalMoveUp"><i class="atamisa-icon-square-1"></i><span>video introduction</span></div></div>
+      <h2 class="video-title" data-ref="0f538b9" data-anim="opalMoveUp">See Inside Our Residence</h2>
+    </div>
+    <div class="video-marquee at-scrolling" data-ref="d7e3d36" data-speed="30">
+      <div class="scrolling-wrapper"><div class="scrolling-inner">
+        <div class="scrolling-item"><div class="scrolling-title"><span>Prime Location</span></div></div><div class="scrolling-item"><div class="scrolling-title"><span>Luxury Living</span></div></div><div class="scrolling-item"><div class="scrolling-title"><span>Trusted Agency</span></div></div><div class="scrolling-item"><div class="scrolling-title"><span>Modern Design</span></div></div><div class="scrolling-item"><div class="scrolling-title"><span>Exclusive Property</span></div></div>
+      </div></div>
+    </div>
+  </section>
+  <!-- S7 PROPERTY VALUES (tabs) -->
+  <section class="at-section values" id="values" data-ref="0389391">
+    <div class="at-container">
+      <div class="values-head">
+        <div class="at-eyebrow " data-ref="e96cbf2" data-anim="opalMoveLeft"><i class="atamisa-icon-square-1"></i><span>Property Values</span></div>
+        <h2 class="at-h2" data-ref="12f3070" data-anim="opalMoveLeft">Discover Accurate Real Estate Values</h2>
+      </div>
+      <div class="value-tabs" data-ref="eb54fcd" data-anim="opalMoveUp">
+        <div class="value-tabs-heading" role="tablist"><button class="value-tab active" type="button" role="tab" aria-selected="true" aria-controls="value-panel-1" id="value-tab-1" data-index="0">Perfect Location</button><button class="value-tab" type="button" role="tab" aria-selected="false" aria-controls="value-panel-2" id="value-tab-2" data-index="1">Smart Homes</button><button class="value-tab" type="button" role="tab" aria-selected="false" aria-controls="value-panel-3" id="value-tab-3" data-index="2">Eco Construction</button></div>
+        <div class="value-tabs-content">
+          <button class="value-tab value-tab-mobile active" type="button" data-index="0" aria-controls="value-panel-1">Perfect Location</button>
+          <div class="value-panel active" id="value-panel-1" role="tabpanel" aria-labelledby="value-tab-1" style="background-image:url('assets/images/original/values/h1_value-3.jpg')">
+            <div class="value-card" data-ref="d228046" data-anim="opalScaleUp">
+              <div class="value-box" data-ref="b412f70">
+                <i class="atamisa-icon-location"></i>
+                <div><h3 class="value-title">Perfect Location</h3><p class="value-description">Enjoy the benefits of a perfect location with great accessibility, modern amenities, and a vibrant community that enhances everyday living.</p></div>
+              </div>
+              <div class="value-link" data-ref="d38df3d"><a class="link-button is-light" href="projects.html"><span>Join us now</span><span class="at-button-icon"><span class="icon-default"><i class="atamisa-icon-arrow-right-up"></i></span><span class="icon-hover"><i class="atamisa-icon-arrow-right-up"></i></span></span></a></div>
+            </div>
+          </div>
+          <button class="value-tab value-tab-mobile" type="button" data-index="1" aria-controls="value-panel-2">Smart Homes</button>
+          <div class="value-panel" id="value-panel-2" role="tabpanel" aria-labelledby="value-tab-2" style="background-image:url('assets/images/original/values/h1_value-2.jpg')">
+            <div class="value-card" data-ref="446d730" data-anim="opalScaleUp">
+              <div class="value-box" data-ref="de39d96">
+                <i class="atamisa-icon-smart-home"></i>
+                <div><h3 class="value-title">Smart Homes</h3><p class="value-description">Experience intelligent living with advanced technology, seamless automation, and enhanced comfort designed to simplify and elevate your lifestyle.</p></div>
+              </div>
+              <div class="value-link" data-ref="cd74a0a"><a class="link-button is-light" href="projects.html"><span>Join us now</span><span class="at-button-icon"><span class="icon-default"><i class="atamisa-icon-arrow-right-up"></i></span><span class="icon-hover"><i class="atamisa-icon-arrow-right-up"></i></span></span></a></div>
+            </div>
+          </div>
+          <button class="value-tab value-tab-mobile" type="button" data-index="2" aria-controls="value-panel-3">Eco Construction</button>
+          <div class="value-panel" id="value-panel-3" role="tabpanel" aria-labelledby="value-tab-3" style="background-image:url('assets/images/original/values/h1_value-1.jpg')">
+            <div class="value-card" data-ref="b53cdf9" data-anim="opalScaleUp">
+              <div class="value-box" data-ref="b2ac9e9">
+                <i class="atamisa-icon-eco"></i>
+                <div><h3 class="value-title">Eco Construction</h3><p class="value-description">Built with sustainability in mind, our eco-friendly designs reduce environmental impact while promoting energy efficiency and long-term durability.</p></div>
+              </div>
+              <div class="value-link" data-ref="1dffcc3"><a class="link-button is-light" href="projects.html"><span>Join us now</span><span class="at-button-icon"><span class="icon-default"><i class="atamisa-icon-arrow-right-up"></i></span><span class="icon-hover"><i class="atamisa-icon-arrow-right-up"></i></span></span></a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- S8 TESTIMONIALS + LOGO STRIP -->
+  <section class="at-section testimonials" id="testimonials" data-ref="423f883">
+    <div class="at-container">
+      <div class="testimonials-row">
+        <div class="testimonials-rating" data-ref="db9da4a">
+          <div class="at-eyebrow is-light" data-ref="4bbfb01" data-anim="opalMoveLeft"><i class="atamisa-icon-square-1"></i><span>Highly Satisfied Clients</span></div>
+          <div class="rating-score" data-ref="b65cf4d" data-anim="opalMoveLeft">
+            <div class="at-counter rating-counter" data-ref="cb31479"><div class="at-counter-number-wrapper"><span class="at-counter-number" data-to="4.9" data-decimals="1" data-duration="2000">0</span></div></div>
+            <h2 class="rating-of" data-ref="c6f73da">/5</h2>
+          </div>
+          <div class="rating-stars" data-ref="69dc0fe" role="img" aria-label="Rated 5 out of 5"><i class="atamisa-icon-star"></i><i class="atamisa-icon-star"></i><i class="atamisa-icon-star"></i><i class="atamisa-icon-star"></i><i class="atamisa-icon-star"></i></div>
+          <div class="rating-text" data-ref="6d5bcac" data-anim="opalMoveLeft"><p>4.9/5 based on 2,500+ reviews</p></div>
+        </div>
+        <div class="testimonials-slider-col" data-ref="fa45d39">
+          <div class="testimonials-slider" data-ref="993f402" data-anim="opalScaleUp">
+            <div class="swiper js-testimonials"><div class="swiper-wrapper">
+              <div class="swiper-slide testimonial-item">
+                <div class="testimonial-quote-icon"><i class="atamisa-icon-quote"></i></div>
+                <div class="testimonial-content"><p>Innovative strategy and stunning execution transformed our brand. Highly impressed with the results and the seamless, professional partnership throughout.</p></div>
+                <div class="testimonial-details">
+                  <div class="testimonial-image"><img src="assets/images/original/testimonials/avartar_1.png" width="70" height="70" alt=""></div>
+                  <div class="testimonial-info"><span class="name">Sarah Mandella</span><span class="job">Supervisor</span></div>
+                </div>
+              </div>
+              <div class="swiper-slide testimonial-item">
+                <div class="testimonial-quote-icon"><i class="atamisa-icon-quote"></i></div>
+                <div class="testimonial-content"><p>The team was incredibly professional and supportive, making my home-buying journey smooth, enjoyable, and completely stress-free from start to finish.</p></div>
+                <div class="testimonial-details">
+                  <div class="testimonial-image"><img src="assets/images/original/testimonials/avartar_2.png" width="70" height="70" alt=""></div>
+                  <div class="testimonial-info"><span class="name">Alex Becher</span><span class="job">Art Director</span></div>
+                </div>
+              </div>
+              <div class="swiper-slide testimonial-item">
+                <div class="testimonial-quote-icon"><i class="atamisa-icon-quote"></i></div>
+                <div class="testimonial-content"><p>From consultation to closing, everything was handled efficiently. I felt fully supported and informed throughout the entire transaction process.</p></div>
+                <div class="testimonial-details">
+                  <div class="testimonial-image"><img src="assets/images/original/testimonials/avartar_3.png" width="70" height="70" alt=""></div>
+                  <div class="testimonial-info"><span class="name">Naum Shapkarovski</span><span class="job">Lead Developer</span></div>
+                </div>
+              </div>
+            </div></div>
+            <button class="at-swiper-button at-swiper-prev" type="button" aria-label="Previous"><i class="atamisa-icon-arrow-left"></i></button>
+            <button class="at-swiper-button at-swiper-next" type="button" aria-label="Next"><i class="atamisa-icon-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="brand-strip">
+      <div class="at-container">
+        <div class="brand-marquee at-scrolling" data-ref="bca43bb" data-anim="opalMoveUp" data-speed="30" data-speed-mobile="15">
+          <div class="scrolling-wrapper"><div class="scrolling-inner"><div class="scrolling-item"><div class="brand-logo"><img src="assets/icons/original/brands/brand-1.svg" alt=""></div></div><div class="scrolling-item"><div class="brand-logo"><img src="assets/icons/original/brands/brand-2.svg" alt=""></div></div><div class="scrolling-item"><div class="brand-logo"><img src="assets/icons/original/brands/brand-3.svg" alt=""></div></div><div class="scrolling-item"><div class="brand-logo"><img src="assets/icons/original/brands/brand-4.svg" alt=""></div></div><div class="scrolling-item"><div class="brand-logo"><img src="assets/icons/original/brands/brand-5.svg" alt=""></div></div><div class="scrolling-item"><div class="brand-logo"><img src="assets/icons/original/brands/brand-6.svg" alt=""></div></div><div class="scrolling-item"><div class="brand-logo"><img src="assets/icons/original/brands/brand-7.svg" alt=""></div></div><div class="scrolling-item"><div class="brand-logo"><img src="assets/icons/original/brands/brand-8.svg" alt=""></div></div><div class="scrolling-item"><div class="brand-logo"><img src="assets/icons/original/brands/brand-9.svg" alt=""></div></div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- S9 TEAM -->
+  <section class="at-section team" id="team" data-ref="034baf1">
+    <div class="at-container">
+      <div class="section-head is-team">
+        <div class="at-eyebrow " data-ref="5c6fc23" data-anim="opalMoveLeft"><i class="atamisa-icon-square-1"></i><span>Professional Team</span></div>
+        <div class="section-head-title">
+          <h2 class="at-h2" data-ref="617b16f" data-anim="opalMoveLeft">Your Property, Our Professional Team</h2>
+        </div>
+        <div class="at-button-wrap section-head-button" data-ref="8a0deb6" data-anim="opalMoveRight"><a class="at-button" href="#"><span class="at-button-text">meet our team</span><span class="at-button-icon"><span class="icon-hover"><i class="atamisa-icon-arrow-right-up"></i></span><span class="icon-default"><i class="atamisa-icon-arrow-right-up"></i></span></span></a></div>
+      </div>
+      <div class="team-slider" data-ref="de42237" data-anim="opalMoveUp">
+        <div class="swiper js-team"><div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="team-item">
+                <div class="team-image"><div class="team-image-inner"><img src="assets/images/original/team/team-4.jpg" width="580" height="764" alt="" loading="lazy"><img src="assets/images/original/team/team-4.jpg" width="580" height="764" alt="" aria-hidden="true" loading="lazy"></div></div>
+                <div class="team-infor"><div class="team-infor-wrap">
+                  <a href="#"><h6 class="team-name">Mira Thompson</h6></a>
+                  <p class="team-job">Ceo & Founder</p>
+                  <div class="team-socials"><a href="#" aria-label="Facebook"><i class="atamisa-icon-facebook-f"></i></a><a href="#" aria-label="X"><i class="atamisa-icon-twitter-x"></i></a><a href="#" aria-label="Pinterest"><i class="atamisa-icon-pinterest"></i></a><a href="#" aria-label="Instagram"><i class="atamisa-icon-instagram"></i></a></div>
+                </div></div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="team-item">
+                <div class="team-image"><div class="team-image-inner"><img src="assets/images/original/team/team-1.jpg" width="580" height="764" alt="" loading="lazy"><img src="assets/images/original/team/team-1.jpg" width="580" height="764" alt="" aria-hidden="true" loading="lazy"></div></div>
+                <div class="team-infor"><div class="team-infor-wrap">
+                  <a href="#"><h6 class="team-name">Katy Hator</h6></a>
+                  <p class="team-job">Excutive Assistant</p>
+                  <div class="team-socials"><a href="#" aria-label="Facebook"><i class="atamisa-icon-facebook-f"></i></a><a href="#" aria-label="X"><i class="atamisa-icon-twitter-x"></i></a><a href="#" aria-label="Pinterest"><i class="atamisa-icon-pinterest"></i></a><a href="#" aria-label="Instagram"><i class="atamisa-icon-instagram"></i></a></div>
+                </div></div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="team-item">
+                <div class="team-image"><div class="team-image-inner"><img src="assets/images/original/team/team-2.jpg" width="580" height="764" alt="" loading="lazy"><img src="assets/images/original/team/team-2.jpg" width="580" height="764" alt="" aria-hidden="true" loading="lazy"></div></div>
+                <div class="team-infor"><div class="team-infor-wrap">
+                  <a href="#"><h6 class="team-name">Oliver Black</h6></a>
+                  <p class="team-job">Director of Architecture</p>
+                  <div class="team-socials"><a href="#" aria-label="Facebook"><i class="atamisa-icon-facebook-f"></i></a><a href="#" aria-label="X"><i class="atamisa-icon-twitter-x"></i></a><a href="#" aria-label="Pinterest"><i class="atamisa-icon-pinterest"></i></a><a href="#" aria-label="Instagram"><i class="atamisa-icon-instagram"></i></a></div>
+                </div></div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="team-item">
+                <div class="team-image"><div class="team-image-inner"><img src="assets/images/original/team/team-5.jpg" width="580" height="764" alt="" loading="lazy"><img src="assets/images/original/team/team-5.jpg" width="580" height="764" alt="" aria-hidden="true" loading="lazy"></div></div>
+                <div class="team-infor"><div class="team-infor-wrap">
+                  <a href="#"><h6 class="team-name">Andrea Willson</h6></a>
+                  <p class="team-job">Operations Manager</p>
+                  <div class="team-socials"><a href="#" aria-label="Facebook"><i class="atamisa-icon-facebook-f"></i></a><a href="#" aria-label="X"><i class="atamisa-icon-twitter-x"></i></a><a href="#" aria-label="Pinterest"><i class="atamisa-icon-pinterest"></i></a><a href="#" aria-label="Instagram"><i class="atamisa-icon-instagram"></i></a></div>
+                </div></div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="team-item">
+                <div class="team-image"><div class="team-image-inner"><img src="assets/images/original/team/team-1.jpg" width="580" height="764" alt="" loading="lazy"><img src="assets/images/original/team/team-1.jpg" width="580" height="764" alt="" aria-hidden="true" loading="lazy"></div></div>
+                <div class="team-infor"><div class="team-infor-wrap">
+                  <a href="#"><h6 class="team-name">James Anderson</h6></a>
+                  <p class="team-job">Real Estate Consultant</p>
+                  <div class="team-socials"><a href="#" aria-label="Facebook"><i class="atamisa-icon-facebook-f"></i></a><a href="#" aria-label="X"><i class="atamisa-icon-twitter-x"></i></a><a href="#" aria-label="Pinterest"><i class="atamisa-icon-pinterest"></i></a><a href="#" aria-label="Instagram"><i class="atamisa-icon-instagram"></i></a></div>
+                </div></div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="team-item">
+                <div class="team-image"><div class="team-image-inner"><img src="assets/images/original/team/team-3.jpg" width="580" height="764" alt="" loading="lazy"><img src="assets/images/original/team/team-3.jpg" width="580" height="764" alt="" aria-hidden="true" loading="lazy"></div></div>
+                <div class="team-infor"><div class="team-infor-wrap">
+                  <a href="#"><h6 class="team-name">Laura Bennett</h6></a>
+                  <p class="team-job">Marketing Manager</p>
+                  <div class="team-socials"><a href="#" aria-label="Facebook"><i class="atamisa-icon-facebook-f"></i></a><a href="#" aria-label="X"><i class="atamisa-icon-twitter-x"></i></a><a href="#" aria-label="Pinterest"><i class="atamisa-icon-pinterest"></i></a><a href="#" aria-label="Instagram"><i class="atamisa-icon-instagram"></i></a></div>
+                </div></div>
+              </div>
+            </div>
+        </div></div>
+      </div>
+    </div>
+  </section>
+  <!-- S10 FAQ -->
+  <section class="at-section faq" id="faq" data-ref="6be6b18" style="background-image:url('assets/images/original/faq/h1_bg-4.jpg')">
+    <div class="at-overlay"></div>
+    <div class="at-container">
+      <div class="faq-row">
+        <div class="faq-head" data-ref="512665d">
+          <div class="at-eyebrow is-light" data-ref="ae0bdfe" data-anim="opalMoveLeft"><i class="atamisa-icon-square-1"></i><span>Frequently Asked Questions</span></div>
+          <h2 class="at-h2" data-ref="87707be" data-anim="opalMoveLeft">Questions? We're here to assist!</h2>
+        </div>
+        <div class="faq-accordion" data-ref="5ef5800" data-anim="opalMoveRight">
+          <div class="faq-item open">
+            <button class="faq-title" type="button" aria-expanded="true" aria-controls="faq-1" id="faq-title-1">
+              <span class="faq-title-text">How do you ensure the quality of your designs?</span>
+              <span class="faq-icon"><i class="atamisa-icon-times icon-opened"></i><i class="atamisa-icon-plus icon-closed"></i></span>
+            </button>
+            <div class="faq-body" id="faq-1" role="region" aria-labelledby="faq-title-1"><div class="faq-body-inner"><p>We maintain high standards through detailed research, creative brainstorming, and multiple review stages, ensuring every design reflects precision, originality, and client satisfaction perfectly.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-title" type="button" aria-expanded="false" aria-controls="faq-2" id="faq-title-2">
+              <span class="faq-title-text">How does the design process begin?</span>
+              <span class="faq-icon"><i class="atamisa-icon-times icon-opened"></i><i class="atamisa-icon-plus icon-closed"></i></span>
+            </button>
+            <div class="faq-body" id="faq-2" role="region" aria-labelledby="faq-title-2"><div class="faq-body-inner"><p>We preserve elite standards through detailed research, creative brainstorming, and multiple review stages, ensuring every concept reflects precision, originality, and client satisfaction perfectly.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-title" type="button" aria-expanded="false" aria-controls="faq-3" id="faq-title-3">
+              <span class="faq-title-text">How long will it take to complete my design project?</span>
+              <span class="faq-icon"><i class="atamisa-icon-times icon-opened"></i><i class="atamisa-icon-plus icon-closed"></i></span>
+            </button>
+            <div class="faq-body" id="faq-3" role="region" aria-labelledby="faq-title-3"><div class="faq-body-inner"><p>We deliver elite standards through detailed research, creative brainstorming, and multiple review stages, ensuring every solution reflects precision, originality, and client satisfaction perfectly.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-title" type="button" aria-expanded="false" aria-controls="faq-4" id="faq-title-4">
+              <span class="faq-title-text">Do you work with specific contractors or suppliers?</span>
+              <span class="faq-icon"><i class="atamisa-icon-times icon-opened"></i><i class="atamisa-icon-plus icon-closed"></i></span>
+            </button>
+            <div class="faq-body" id="faq-4" role="region" aria-labelledby="faq-title-4"><div class="faq-body-inner"><p>We uphold elite standards through detailed research, creative brainstorming, and multiple review stages, ensuring every project reflects precision, originality, and client satisfaction perfectly.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-title" type="button" aria-expanded="false" aria-controls="faq-5" id="faq-title-5">
+              <span class="faq-title-text">Do I need to hire an architect for my project?</span>
+              <span class="faq-icon"><i class="atamisa-icon-times icon-opened"></i><i class="atamisa-icon-plus icon-closed"></i></span>
+            </button>
+            <div class="faq-body" id="faq-5" role="region" aria-labelledby="faq-title-5"><div class="faq-body-inner"><p>We support elite standards through detailed research, creative brainstorming, and multiple review stages, ensuring every outcome reflects precision, originality, and client satisfaction perfectly.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- S11 BLOG -->
+  <section class="at-section blog" id="blog" data-ref="eee500d">
+    <div class="at-container">
+      <div class="section-head is-team">
+        <div class="at-eyebrow " data-ref="602e90a" data-anim="opalMoveLeft"><i class="atamisa-icon-square-1"></i><span>News & Insights</span></div>
+        <div class="section-head-title">
+          <h2 class="at-h2" data-ref="adcfa02" data-anim="opalMoveLeft">Discover Our Latest Insight Articles</h2>
+        </div>
+        <div class="at-button-wrap section-head-button" data-ref="88b8528" data-anim="opalMoveRight"><a class="at-button" href="blog.html"><span class="at-button-text">view all Posts</span><span class="at-button-icon"><span class="icon-hover"><i class="atamisa-icon-arrow-right-up"></i></span><span class="icon-default"><i class="atamisa-icon-arrow-right-up"></i></span></span></a></div>
+      </div>
+      <div class="blog-slider" data-ref="7386304" data-anim="opalMoveUp">
+        <div class="swiper js-blog"><div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <article class="post-card">
+                <a class="post-thumbnail" href="blog-details.html"><img src="assets/images/original/blog/blog_12.jpg" width="1024" height="749" alt="" loading="lazy"></a>
+                <div class="post-content">
+                  <div class="entry-meta"><a class="post-category" href="blog.html">Business</a><time class="post-date" datetime="2025-12-01">December 1, 2025</time></div>
+                  <h3 class="post-title"><a href="blog-details.html">Are Sustainable Materials the Future of Homes?</a></h3>
+                  <div class="post-excerpt"><p>When it comes to headshots, solid colors are your best friend. Busy patterns can be distracting, and extremely bright neons not only pull attention away from your face but can also make your photos feel dated…</p></div>
+                </div>
+              </article>
+            </div>
+            <div class="swiper-slide">
+              <article class="post-card">
+                <a class="post-thumbnail" href="blog-details.html"><img src="assets/images/original/blog/blog_11.jpg" width="1024" height="749" alt="" loading="lazy"></a>
+                <div class="post-content">
+                  <div class="entry-meta"><a class="post-category" href="blog.html">Home Inspiration</a><time class="post-date" datetime="2025-12-01">December 1, 2025</time></div>
+                  <h3 class="post-title"><a href="blog-details.html">Biophilic Design: Bringing Nature Indoors in Modern Spaces</a></h3>
+                  <div class="post-excerpt"><p>We know the power a home has to shape lives. Every day we help Bay Area agents market some of the most desirable properties in the country. We also know how fortunate we are to work in such a vibrant market. That’s why we’re a proud sponsor of Home for a Home, an organization dedicated to bringing safe, secure housing to families in need.</p></div>
+                </div>
+              </article>
+            </div>
+            <div class="swiper-slide">
+              <article class="post-card">
+                <a class="post-thumbnail" href="blog-details.html"><img src="assets/images/original/blog/blog_10.jpg" width="1024" height="749" alt="" loading="lazy"></a>
+                <div class="post-content">
+                  <div class="entry-meta"><a class="post-category" href="blog.html">Investment Advice</a><time class="post-date" datetime="2025-12-01">December 1, 2025</time></div>
+                  <h3 class="post-title"><a href="blog-details.html">Which Agency Offers The Best Inbound Marketing Services for Growth?</a></h3>
+                  <div class="post-excerpt"><p>From Victorian charm to sleek Mid-century modern designs, the San Francisco Bay Area boasts some of the most iconic and diverse architectural styles in the country styles we have the privilege of capturing through our</p></div>
+                </div>
+              </article>
+            </div>
+            <div class="swiper-slide">
+              <article class="post-card">
+                <a class="post-thumbnail" href="blog-details.html"><img src="assets/images/original/blog/blog_9.jpg" width="1024" height="749" alt="" loading="lazy"></a>
+                <div class="post-content">
+                  <div class="entry-meta"><a class="post-category" href="blog.html">Market Insights</a><time class="post-date" datetime="2025-12-01">December 1, 2025</time></div>
+                  <h3 class="post-title"><a href="blog-details.html">Tiny Homes: Big Benefits for Sustainable Lifestyles</a></h3>
+                  <div class="post-excerpt"><p>Inside, the home delivers 20th century history with helpful modern glow-ups. Think pocket doors, leaded glass windows, and three gas fireplaces. Even the window benches invite you to curl up with a book.</p></div>
+                </div>
+              </article>
+            </div>
+            <div class="swiper-slide">
+              <article class="post-card">
+                <a class="post-thumbnail" href="blog-details.html"><img src="assets/images/original/blog/blog_8.jpg" width="1024" height="749" alt="" loading="lazy"></a>
+                <div class="post-content">
+                  <div class="entry-meta"><a class="post-category" href="blog.html">Selling Strategies</a><time class="post-date" datetime="2025-12-01">December 1, 2025</time></div>
+                  <h3 class="post-title"><a href="blog-details.html">Biophilic Architecture: Nature-Inspired Design for Living Spaces</a></h3>
+                  <div class="post-excerpt"><p>Open Homes isn’t your average real estate photography company. Our experience shooting over 100,000 listings has allowed us to develop a way to deliver magazine-quality architectural photos at real estate photography</p></div>
+                </div>
+              </article>
+            </div>
+            <div class="swiper-slide">
+              <article class="post-card">
+                <a class="post-thumbnail" href="blog-details.html"><img src="assets/images/original/blog/blog_7.jpg" width="1024" height="749" alt="" loading="lazy"></a>
+                <div class="post-content">
+                  <div class="entry-meta"><a class="post-category" href="blog.html">Tip & Tricks</a><time class="post-date" datetime="2025-12-01">December 1, 2025</time></div>
+                  <h3 class="post-title"><a href="blog-details.html">Smart Homes: Redefining the Future of Living</a></h3>
+                  <div class="post-excerpt"><p>Open Homes isn’t your average real estate photography company. Our experience shooting over 100,000 listings has allowed us to develop a way to deliver magazine-quality architectural photos at real estate photography</p></div>
+                </div>
+              </article>
+            </div>
+        </div></div>
+      </div>
+    </div>
+  </section>
+  <!-- S12 CONTACT -->
+  <section class="at-section contact" id="contact" data-ref="2f23aa7">
+    <div class="at-container">
+      <div class="contact-row">
+        <div class="contact-info" data-ref="0b438b9">
+          <h2 class="contact-title" data-ref="a69ac74" data-anim="opalMoveUp">Contact our agency</h2>
+          <div class="contact-grid">
+            <div class="contact-box" data-ref="a187e70" data-anim="opalMoveUp"><span class="contact-label">24/7 Support</span><a class="contact-value" href="tel:+1890123456">+1890 123 456</a></div>
+            <div class="contact-box" data-ref="a6ef570" data-anim="opalMoveUp" data-delay="50"><span class="contact-label">Email Us</span><a class="contact-value" href="mailto:support@example.com">support@example.com</a></div>
+            <div class="contact-box" data-ref="860644c" data-anim="opalMoveUp" data-delay="100"><span class="contact-label">Chat Support</span><a class="contact-value is-underlined" href="#">Start live chat</a></div>
+            <div class="contact-box" data-ref="d83cdc1" data-anim="opalMoveUp" data-delay="150"><span class="contact-label">Opening Hour</span><span class="contact-value">Mon-Fri: 8am-6pm</span></div>
+          </div>
+          <h3 class="contact-book" data-ref="b016894" data-anim="opalMoveUp">Book A Call</h3>
+          <div class="contact-book-text" data-ref="7ccdf8e" data-anim="opalMoveUp"><p>A 30-min discovery call to see how we can help.</p></div>
+          <div class="contact-agent" data-ref="98e654d" data-anim="opalMoveUp">
+            <figure class="contact-agent-img"><img src="assets/images/original/contact/avatar_5.jpg" width="70" height="70" alt=""></figure>
+            <div class="contact-agent-content"><h6 class="contact-agent-name">Morgane Polanski</h6><p class="contact-agent-role">Certificate Agent</p></div>
+          </div>
+        </div>
+        <div class="contact-form-card" data-ref="3bf94a3" data-anim="opalMoveUp">
+          <h5 class="contact-form-title" data-ref="90c5770">Leave Us A Message</h5>
+          <form class="contact-form" data-ref="27b930a" novalidate>
+            <input type="text" name="your-name" placeholder="Name *" autocomplete="name" required>
+            <input type="email" name="your-email" placeholder="Email address *" autocomplete="email" required>
+            <select name="subject" required><option value="">Subject</option><option>Legal Assistance</option><option>Market Analysis</option><option>Rental &amp; Leasing</option><option>Buying and Selling</option></select>
+            <textarea name="your-message" rows="4" placeholder="Message"></textarea>
+            <button type="submit" class="at-button form-button"><span class="at-button-text">send a message</span><span class="at-button-icon"><span class="icon-hover"><i class="atamisa-icon-arrow-right-up"></i></span><span class="icon-default"><i class="atamisa-icon-arrow-right-up"></i></span></span></button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ===== Shared footer: same markup as components/footer.html ===== -->
+<!-- Footer (reference: Elementor template 76). -->
+<footer class="site-footer" data-ref="07b7dcd">
+  <div class="footer-overlay"></div>
+  <div class="footer-inner">
+    <div class="footer-marquee at-scrolling" data-ref="54d911d" data-speed="100">
+      <div class="scrolling-wrapper"><div class="scrolling-inner">
+        <div class="scrolling-item"><div class="scrolling-title"><a href="#" title="Grow your real estate business"><span>Grow your real estate business</span></a></div></div><div class="scrolling-item"><div class="scrolling-icon"><i class="atamisa-icon-asterisk-1"></i></div></div>
+      </div></div>
+    </div>
+
+    <div class="footer-card" data-ref="footer-card">
+      <div class="footer-brand" data-ref="235a961">
+        <a class="footer-logo" href="index.html" data-ref="1881623"><img src="assets/images/original/brand/logo.svg" width="164" height="36" alt="Atamisa"></a>
+        <p class="footer-follow" data-ref="7ac2bd9">Follow us:</p>
+        <div class="footer-social" data-ref="9cef87f">
+          <a href="#" aria-label="Facebook"><img src="assets/icons/original/facebook-f.svg" alt=""></a>
+          <a href="#" aria-label="X"><img src="assets/icons/original/x-twitter.svg" alt=""></a>
+          <a href="#" aria-label="Instagram"><img src="assets/icons/original/instagram.svg" alt=""></a>
+          <a href="#" aria-label="Pinterest"><i class="atamisa-icon-pinterest"></i></a>
+        </div>
+        <p class="footer-copy" data-ref="998f0e8">Copyright © 2026 <a href="#">Atamisa</a>. All rights reserved</p>
+        <p class="footer-copy" data-ref="abd4c46">Template Designed by <a href="#">Opal_WP</a></p>
+      </div>
+      <div class="footer-columns" data-ref="2f2d2ba">
+          <div class="footer-links">
+            <h4 class="footer-links-title"><img class="footer-square" src="assets/icons/original/square.svg" alt="" aria-hidden="true"><span>Quick links</span></h4>
+            <ul><li><a href="about.html">Overview</a></li><li><a href="#">Features</a></li><li><a href="#">Solutions</a></li><li><a href="#">Tutorials</a></li><li><a href="#">Pricing</a></li></ul>
+          </div>
+          <div class="footer-links">
+            <h4 class="footer-links-title"><img class="footer-square" src="assets/icons/original/square.svg" alt="" aria-hidden="true"><span>company</span></h4>
+            <ul><li><a href="about.html">About Us</a></li><li><a href="#">Careers</a></li><li><a href="blog.html">News</a></li><li><a href="#">Media Kit</a></li><li><a href="contact.html">Contact</a></li></ul>
+          </div>
+          <div class="footer-links">
+            <h4 class="footer-links-title"><img class="footer-square" src="assets/icons/original/square.svg" alt="" aria-hidden="true"><span>Resources</span></h4>
+            <ul><li><a href="blog.html">Blog</a></li><li><a href="#">Help Center</a></li><li><a href="#">Tutorials</a></li><li><a href="#">Support</a></li><li><a href="#">Services</a></li></ul>
+          </div>
+          <div class="footer-links">
+            <h4 class="footer-links-title"><img class="footer-square" src="assets/icons/original/square.svg" alt="" aria-hidden="true"><span>Collaborate</span></h4>
+            <ul><li><a href="#">Partners</a></li><li><a href="#">Partners Program</a></li><li><a href="#">Affiliate Program</a></li><li><a href="#">Community</a></li><li><a href="#">HR Partner Program</a></li></ul>
+          </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<a href="#" class="scrollup" aria-label="Scroll to top"><i class="atamisa-icon-arrow-up"></i></a>
+<!-- ===== end shared component ===== -->
+</div>
+
+<!-- Video popup (hero play button) -->
+<div class="video-lightbox" id="videoLightbox" aria-hidden="true">
+  <div class="video-lightbox-bg"></div>
+  <div class="video-lightbox-content"><button class="video-lightbox-close" type="button" aria-label="Close">&times;</button><div class="video-lightbox-frame"></div></div>
+</div>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/vendor/swiper-bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

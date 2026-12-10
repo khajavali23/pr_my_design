@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lakeview Villa – Atamisa</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/vendor/swiper-bundle.min.css">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="assets/fonts/atamisa-icon/atamisa-icon.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="page-project-details">
+<div id="page" class="site">
+
+<!-- ===== Shared header: same markup as components/header.html ===== -->
+<!-- Header (reference: Elementor template 1740). Transparent, absolutely positioned over the first section; not sticky. -->
+<header class="site-header" data-ref="header">
+  <div class="header-inner">
+    <div class="header-brand" data-ref="be5a835">
+      <a class="site-logo" href="index.html" data-ref="bfbc265" aria-label="Atamisa home"><img src="assets/images/original/brand/logo.svg" width="164" height="36" alt="Atamisa"></a>
+    </div>
+
+    <nav class="main-navigation" data-ref="5025608" aria-label="Primary">
+      <ul class="menu">
+        <li class="menu-item menu-item-has-mega">
+          <a href="index.html"><span class="hover-text" data-name="Home"><span>Home</span></span></a>
+          <div class="mega-menu" data-ref="5086">
+            <div class="mega-menu-inner">
+              <a class="mega-item" href="index.html">
+                <span class="mega-thumb"><img src="assets/images/original/megamenu/menu_h1.jpg" width="410" height="460" alt=""></span>
+                <span class="mega-title">Homepage 01</span>
+              </a>
+              <a class="mega-item" href="#">
+                <span class="mega-thumb"><img src="assets/images/original/megamenu/menu_h2.jpg" width="410" height="460" alt=""></span>
+                <span class="mega-title">Homepage 02</span>
+              </a>
+              <a class="mega-item" href="#">
+                <span class="mega-thumb"><img src="assets/images/original/megamenu/menu_h3.jpg" width="410" height="460" alt=""></span>
+                <span class="mega-title">Homepage 03</span>
+              </a>
+              <a class="mega-item" href="#">
+                <span class="mega-thumb"><img src="assets/images/original/megamenu/menu_h4.jpg" width="410" height="460" alt=""></span>
+                <span class="mega-title">Homepage 04</span>
+              </a>
+            </div>
+          </div>
+        </li>
+        <li class="menu-item menu-item-has-children">
+          <a href="#"><span class="hover-text" data-name="Pages"><span>Pages</span></span></a>
+          <ul class="sub-menu">
+            <li><a href="about.html"><span>About Us</span></a></li>
+            <li><a href="#"><span>Our Team</span></a></li>
+            <li><a href="#"><span>Team Single</span></a></li>
+            <li><a href="#"><span>Pricing Plan</span></a></li>
+            <li><a href="#"><span>FAQs Page</span></a></li>
+            <li><a href="#"><span>404 Error Page</span></a></li>
+          </ul>
+        </li>
+        <li class="menu-item menu-item-has-children">
+          <a href="business.html"><span class="hover-text" data-name="Services"><span>Services</span></span></a>
+          <ul class="sub-menu">
+            <li><a href="business.html"><span>Services Style 01</span></a></li>
+            <li><a href="#"><span>Services Style 02</span></a></li>
+            <li><a href="#"><span>Services Style 03</span></a></li>
+            <li><a href="#"><span>Service Details</span></a></li>
+          </ul>
+        </li>
+        <li class="menu-item menu-item-has-children current-menu-ancestor current-menu-parent">
+          <a href="projects.html"><span class="hover-text" data-name="Projects"><span>Projects</span></span></a>
+          <ul class="sub-menu">
+            <li><a href="projects.html"><span>Projects Style 01</span></a></li>
+            <li><a href="gallery.html"><span>Projects Style 02</span></a></li>
+            <li class="current-menu-item"><a href="project-details.html" aria-current="page"><span>Project Details</span></a></li>
+          </ul>
+        </li>
+        <li class="menu-item menu-item-has-children current_page_parent">
+          <a href="blog.html"><span class="hover-text" data-name="Blog"><span>Blog</span></span></a>
+          <ul class="sub-menu">
+            <li><a href="blog.html"><span>Blog Standard</span></a></li>
+            <li><a href="#"><span>Blog Grid</span></a></li>
+            <li><a href="#"><span>Blog List</span></a></li>
+            <li><a href="blog-details.html"><span>Single Blog</span></a></li>
+          </ul>
+        </li>
+        <li class="menu-item">
+          <a href="contact.html"><span class="hover-text" data-name="Contact"><span>Contact</span></span></a>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="header-actions" data-ref="793d335">
+      <div class="header-phone" data-ref="df69dcd">
+        <a class="header-phone-icon" href="tel:+1890123456" tabindex="-1" aria-hidden="true"><i class="atamisa-icon-phone"></i></a>
+        <a class="header-phone-text" href="tel:+1890123456">Call us: <b>+1890 123 456</b></a>
+      </div>
+      <div class="header-cta" data-ref="d4b84f9">
+        <a class="at-button" href="contact.html"><span class="at-button-text">get in touch</span><span class="at-button-icon"><span class="icon-hover"><i class="atamisa-icon-arrow-right-up"></i></span><span class="icon-default"><i class="atamisa-icon-arrow-right-up"></i></span></span></a>
+      </div>
+      <button class="menu-toggle" type="button" data-ref="6a6c4f4" aria-controls="mobileNav" aria-label="Open menu"><i class="atamisa-icon-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile drawer (theme: .atamisa-mobile-nav, toggled by html.mobile-nav-active). Sub-menu toggles are injected by main.js. -->
+<div class="atamisa-mobile-nav" id="mobileNav" aria-label="Mobile menu">
+  <div class="menu-scroll-mobile">
+    <div class="site-branding"><a href="index.html"><img src="assets/images/original/brand/logo.svg" width="164" height="36" alt="Atamisa"></a></div>
+    <a href="#" class="mobile-nav-close" aria-label="Close menu"><i class="atamisa-icon-times"></i></a>
+    <nav class="mobile-navigation" aria-label="Mobile Navigation">
+      <ul class="menu">
+        <li class="menu-item menu-item-has-children"><a href="index.html">Home</a>
+          <ul class="sub-menu"><li class="menu-item"><a href="index.html">Home 1</a></li><li class="menu-item"><a href="#">Home 2</a></li><li class="menu-item"><a href="#">Home 3</a></li><li class="menu-item"><a href="#">Home 4</a></li></ul></li>
+        <li class="menu-item menu-item-has-children"><a href="#">Pages</a>
+          <ul class="sub-menu"><li class="menu-item"><a href="about.html">About Us</a></li><li class="menu-item"><a href="#">Our Team</a></li><li class="menu-item"><a href="#">Team Single</a></li><li class="menu-item"><a href="#">Pricing Plan</a></li><li class="menu-item"><a href="#">FAQs Page</a></li><li class="menu-item"><a href="#">404 Error Page</a></li></ul></li>
+        <li class="menu-item menu-item-has-children"><a href="business.html">Services</a>
+          <ul class="sub-menu"><li class="menu-item"><a href="business.html">Services Style 01</a></li><li class="menu-item"><a href="#">Services Style 02</a></li><li class="menu-item"><a href="#">Services Style 03</a></li><li class="menu-item"><a href="#">Service Details</a></li></ul></li>
+        <li class="menu-item menu-item-has-children current-menu-ancestor current-menu-parent"><a href="projects.html">Projects</a>
+          <ul class="sub-menu"><li class="menu-item"><a href="projects.html">Projects Style 01</a></li><li class="menu-item"><a href="gallery.html">Projects Style 02</a></li><li class="menu-item current-menu-item"><a href="project-details.html" aria-current="page">Project Details</a></li></ul></li>
+        <li class="menu-item menu-item-has-children current_page_parent"><a href="blog.html">Blog</a>
+          <ul class="sub-menu"><li class="menu-item"><a href="blog.html">Blog Standard</a></li><li class="menu-item"><a href="#">Blog Grid</a></li><li class="menu-item"><a href="#">Blog List</a></li><li class="menu-item"><a href="blog-details.html">Single Blog</a></li></ul></li>
+        <li class="menu-item"><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</div>
+<div class="atamisa-overlay"></div>
+<!-- ===== end shared component ===== -->
+
+<main id="main" class="site-main">
+  <!-- Single title banner (reference: Elementor template 1652 "BC-single"): breadcrumb only, background from the theme's .breadcrumb-wrap -->
+  <section class="page-title-bar is-single" data-ref="ced3b12" style="background-image:url('assets/images/original/page-title/faq-bc.jpg')">
+    <div class="page-title-overlay"></div>
+    <div class="page-title-inner">
+      <nav class="breadcrumb-trail" aria-label="Breadcrumb">
+        <a href="index.html">Home</a><span class="breadcrumb-sep"><i class="atamisa-icon-square-1"></i></span><a href="projects.html">Projects</a><span class="breadcrumb-sep"><i class="atamisa-icon-square-1"></i></span><a href="projects.html?type=building">Building</a><span class="breadcrumb-sep"><i class="atamisa-icon-square-1"></i></span><span class="breadcrumb-current">Lakeview Villa</span>
+      </nav>
+    </div>
+  </section>
+
+  <!-- Theme single-project template: header (location, title, featured image) + Elementor content + post navigation -->
+  <div class="pd-content">
+    <div class="at-container pd-header">
+      <div class="pd-location" data-ref=".single-projects-header .project-location@0"><i class="atamisa-icon-map-pin-line"></i><a href="projects.html?location=denver-colorado">Denver, Colorado</a></div>
+      <h2 class="pd-title" data-ref=".single-projects-header .entry-title@0">Lakeview Villa</h2>
+      <div class="pd-thumbnail" data-ref=".project-single-thumbnail@0"><img src="assets/images/original/projects/project_15.jpg" width="1300" height="867" alt="Lakeview Villa"></div>
+    </div>
+
+    <div class="at-container pd-body">
+      <!-- P1 Info: 4 icon boxes in two row groups (columns on <=1200px) -->
+      <section class="pd-info" data-ref="9f45604">
+        <div class="pd-info-group" data-ref="afc4f1c">
+          <div class="pd-info-box" data-ref="0fa3b4a"><span class="pd-info-icon"><i class="atamisa-icon-house-3"></i></span><div class="pd-info-content"><div class="pd-info-title">Project Type</div><p class="pd-info-value">Lakeview Residence</p></div></div>
+          <div class="pd-info-box" data-ref="a7410e5"><span class="pd-info-icon"><i class="atamisa-icon-area"></i></span><div class="pd-info-content"><div class="pd-info-title">Project Area</div><p class="pd-info-value">1250 Sqft</p></div></div>
+        </div>
+        <div class="pd-info-group" data-ref="e063be8">
+          <div class="pd-info-box" data-ref="024eb00"><span class="pd-info-icon"><i class="atamisa-icon-date"></i></span><div class="pd-info-content"><div class="pd-info-title">Start date:</div><p class="pd-info-value">November 12, 2020</p></div></div>
+          <div class="pd-info-box" data-ref="2d51485"><span class="pd-info-icon"><i class="atamisa-icon-price"></i></span><div class="pd-info-content"><div class="pd-info-title">Price Range</div><p class="pd-info-value">$69.000 - $95.000</p></div></div>
+        </div>
+      </section>
+
+      <!-- P2 About this property (66.67%) | key features + agent card (33.33%) -->
+      <section class="pd-about" data-ref="e65f42b">
+        <div class="pd-about-main" data-ref="b1e2e75">
+          <h4 class="pd-h4 pd-about-title" data-ref="25bdc6d">About this property</h4>
+          <div class="pd-text pd-mb-30" data-ref="6039fb0"><p>A family house is more than just a place to live it is a sanctuary where warmth, unity, and comfort naturally come together. Within its walls, cherished moments unfold as family members share their daily lives, celebrate milestones, and create a strong foundation of love and connection. It is the place where ordinary routines become lasting traditions, and where every challenge is faced with support and care. Daily life within this space nurtures relationships and fosters a sense of belonging that endures across generations.</p></div>
+          <h5 class="pd-h5" data-ref="c4b67b0">Spaces That Bring People Closer</h5>
+          <div class="pd-text pd-mb-32" data-ref="39c189c">Designed with both comfort and function in mind, the family house provides inviting living areas, cozy bedrooms, and a welcoming kitchen that often becomes the true heart of the home. Each space is thoughtfully arranged to encourage relaxation, laughter, and meaningful interactions. From quiet evenings by the fireplace to lively celebrations, the house shapes moments of joy and closeness. Every room is intentionally crafted to support connection, making togetherness an effortless part of everyday life.</div>
+          <h5 class="pd-h5" data-ref="d669302">A Retreat of Comfort</h5>
+          <div class="pd-text pd-mb-30" data-ref="b13edb2">Lavish furnishings, soft textures, and warm lighting create an atmosphere that soothes the senses. Every feature is carefully selected to promote deep rest and ease. From quiet evenings alone to shared moments with loved ones, the bedroom becomes a sanctuary where comfort and serenity thrive. Every detail supports a sense of peaceful retreat in daily life.</div>
+          <ul class="pd-list pd-mb-30" data-ref="7a30f4a">
+            <li><span class="pd-list-icon"><i class="atamisa-icon-square-1"></i></span><span class="pd-list-text">Compact Design: Fits perfectly into any room or workspace.</span></li>
+            <li><span class="pd-list-icon"><i class="atamisa-icon-square-1"></i></span><span class="pd-list-text">Smart Sensing: Automatically adjusts settings based on air quality.</span></li>
+            <li><span class="pd-list-icon"><i class="atamisa-icon-square-1"></i></span><span class="pd-list-text">Child Safe: Features a secure, tamper-proof locking mechanism.</span></li>
+            <li><span class="pd-list-icon"><i class="atamisa-icon-square-1"></i></span><span class="pd-list-text">Eco Mode: Conserves energy without compromising effectiveness.</span></li>
+          </ul>
+          <h5 class="pd-h5" data-ref="5b840b1">Legacy of Love Across Generations</h5>
+          <div class="pd-text" data-ref="667a20a">Beyond walls and rooms, a family house carries the spirit of those who live within it. It becomes a living archive of laughter, growth, and shared experiences. Passed from one generation to the next, it preserves stories and values, reminding everyone that a home is not only where you live, but where love continues to thrive. Its legacy is built on the small everyday moments that shape enduring family bonds.</div>
+        </div>
+        <aside class="pd-about-side" data-ref="fe054d2">
+          <h5 class="pd-h5 pd-side-title" data-ref="dc731d7">Key Property Features</h5>
+          <div class="pd-property" data-ref="ce2fadf"><div class="pd-property-inner">
+            <ul>
+              <li><i class="atamisa-icon-bedroom"></i><span class="list-name">bed: </span><span class="list-value">6</span></li>
+              <li><i class="atamisa-icon-bath"></i><span class="list-name">Bath: </span><span class="list-value">3</span></li>
+              <li><i class="atamisa-icon-car"></i><span class="list-name">Parking: </span><span class="list-value">2</span></li>
+              <li><i class="atamisa-icon-land-area"></i><span class="list-name">SQFT: </span><span class="list-value">1245 SQFT</span></li>
+            </ul>
+          </div></div>
+          <div class="pd-agent" data-ref="329c26b" style="background-image:url('assets/images/original/project-details/gallery_1.jpg')">
+            <h5 class="pd-h5 pd-agent-title" data-ref="12176e9">Connect Directly With The Responsible Agent</h5>
+            <div class="pd-agent-contacts" data-ref="201815f">
+              <div class="pd-agent-item" data-ref="ed70da9"><div class="pd-agent-label">24/7 Support</div><p class="pd-agent-value"><a href="tel:+1890123456">+1890 123 456</a></p></div>
+              <div class="pd-agent-item" data-ref="50943c0"><div class="pd-agent-label">Email Us</div><p class="pd-agent-value"><a href="mailto:support@example.com">support@example.com</a></p></div>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <!-- P3 Additional amenities: 5 columns of 3 (grid 5 / 3 / 2 columns) -->
+      <section class="pd-amenities" data-ref="36ae9b7">
+        <h4 class="pd-h4 pd-amenities-title" data-ref="a766529">Additional Amenities</h4>
+        <div class="pd-amenities-grid" data-ref="caeddb6">
+          <div class="pd-amenities-col" data-ref="9928076">
+            <h6 class="pd-amenity" data-ref="300fda1"><span class="pd-amenity-icon"><i class="atamisa-icon-check-line"></i></span><span>Beach Access</span></h6>
+            <h6 class="pd-amenity" data-ref="c1f8fe4"><span class="pd-amenity-icon"><i class="atamisa-icon-check-line"></i></span><span>City Lights Views</span></h6>
+            <h6 class="pd-amenity" data-ref="aacf523"><span class="pd-amenity-icon"><i class="atamisa-icon-check-line"></i></span><span>Community Clubhouse</span></h6>
+          </div>
+          <div class="pd-amenities-col" data-ref="ca57854">
+            <h6 class="pd-amenity" data-ref="dcd058f"><span class="pd-amenity-icon"><i class="atamisa-icon-check-line"></i></span><span>Community Pool</span></h6>
+            <h6 class="pd-amenity" data-ref="a8a66b7"><span class="pd-amenity-icon"><i class="atamisa-icon-check-line"></i></span><span>Custom Feature</span></h6>
+            <h6 class="pd-amenity" data-ref="71ad440"><span class="pd-amenity-icon"><i class="atamisa-icon-check-line"></i></span><span>Frameless Glass Showers</span></h6>
+          </div>
+          <div class="pd-amenities-col" data-ref="0768912">
+            <h6 class="pd-amenity" data-ref="0ffffa9"><span class="pd-amenity-icon"><i class="atamisa-icon-check-line"></i></span><span>Heated Floors</span></h6>
+            <h6 class="pd-amenity" data-ref="4436129"><span class="pd-amenity-icon"><i class="atamisa-icon-check-line"></i></span><span>Hardwood Floors</span></h6>
+            <h6 class="pd-amenity" data-ref="a7f151d"><span class="pd-amenity-icon"><i class="atamisa-icon-check-line"></i></span><span>Great Schools</span></h6>
+          </div>
+          <div class="pd-amenities-col" data-ref="70f92b3">
+            <h6 class="pd-amenity" data-ref="e530a81"><span class="pd-amenity-icon"><i class="atamisa-icon-check-line"></i></span><span>Ocean Views</span></h6>
+            <h6 class="pd-amenity" data-ref="b623184"><span class="pd-amenity-icon"><i class="atamisa-icon-check-line"></i></span><span>New Construction</span></h6>
+            <h6 class="pd-amenity" data-ref="301164c"><span class="pd-amenity-icon"><i class="atamisa-icon-check-line"></i></span><span>Golf Course Lot</span></h6>
+          </div>
+          <div class="pd-amenities-col" data-ref="70cb0ba">
+            <h6 class="pd-amenity" data-ref="f596fc3"><span class="pd-amenity-icon"><i class="atamisa-icon-check-line"></i></span><span>Large Lot</span></h6>
+            <h6 class="pd-amenity" data-ref="eae42ed"><span class="pd-amenity-icon"><i class="atamisa-icon-check-line"></i></span><span>Oversized Windows</span></h6>
+            <h6 class="pd-amenity" data-ref="d179499"><span class="pd-amenity-icon"><i class="atamisa-icon-check-line"></i></span><span>Custom Feature here</span></h6>
+          </div>
+        </div>
+      </section>
+
+      <!-- P4 Interior space design: heading + tabs (Photos grid + lightbox / Video popup / Floor-plan slider).
+           Below 768px the tabs become an accordion: each title sits above its own panel. -->
+      <section class="pd-design" data-ref="2cc1bcd">
+        <h4 class="pd-h4 pd-design-title" data-ref="0da5b91">Interior Space Design</h4>
+        <div class="pd-tabs js-pd-tabs" data-ref="9bfdaa7">
+          <div class="pd-tabs-heading" role="tablist" aria-label="Interior Space Design">
+            <button class="pd-tab-title" id="pd-tab-1" type="button" role="tab" aria-selected="true" aria-controls="pd-panel-1" tabindex="0" style="--order:1"><span>Photos</span></button>
+            <button class="pd-tab-title" id="pd-tab-2" type="button" role="tab" aria-selected="false" aria-controls="pd-panel-2" tabindex="-1" style="--order:2"><span>Video</span></button>
+            <button class="pd-tab-title" id="pd-tab-3" type="button" role="tab" aria-selected="false" aria-controls="pd-panel-3" tabindex="-1" style="--order:3"><span>Floor Plans</span></button>
+          </div>
+          <div class="pd-tabs-content">
+            <div class="pd-tab-panel active" id="pd-panel-1" role="tabpanel" aria-labelledby="pd-tab-1" style="--order:1" data-ref="e8b86eb">
+              <div class="pd-photos js-lightbox" data-ref="5ac1c21" data-anim="opalMoveUp"><div class="pd-photos-inner">
+                <div class="pd-photos-grid">
+                  <a class="pd-photo" href="assets/images/original/project-details/gallery_1.jpg" data-title="gallery_1"><img src="assets/images/original/project-details/gallery_1.jpg" width="1000" height="692" alt="gallery_1" loading="lazy"></a>
+                  <a class="pd-photo" href="assets/images/original/project-details/gallery_2.jpg" data-title="gallery_2"><img src="assets/images/original/project-details/gallery_2.jpg" width="1000" height="692" alt="gallery_2" loading="lazy"></a>
+                  <a class="pd-photo" href="assets/images/original/project-details/gallery_3.jpg" data-title="gallery_3"><img src="assets/images/original/project-details/gallery_3.jpg" width="1000" height="692" alt="gallery_3" loading="lazy"></a>
+                  <a class="pd-photo" href="assets/images/original/project-details/gallery_5.jpg" data-title="gallery_5"><img src="assets/images/original/project-details/gallery_5.jpg" width="1000" height="692" alt="gallery_5" loading="lazy"></a>
+                  <a class="pd-photo" href="assets/images/original/project-details/gallery_6.jpg" data-title="gallery_6"><img src="assets/images/original/project-details/gallery_6.jpg" width="1000" height="692" alt="gallery_6" loading="lazy"></a>
+                  <a class="pd-photo" href="assets/images/original/project-details/gallery_7.jpg" data-title="gallery_7"><img src="assets/images/original/project-details/gallery_7.jpg" width="1000" height="692" alt="gallery_7" loading="lazy"></a>
+                </div>
+              </div></div>
+              <div class="pd-view-all" data-ref="3458168"><a class="pd-view-all-link" href="#"><span class="pd-view-all-inner"><i class="atamisa-icon-view-grid"></i><span>View All Photos</span></span></a></div>
+            </div>
+            <div class="pd-tab-panel" id="pd-panel-2" role="tabpanel" aria-labelledby="pd-tab-2" style="--order:2" data-ref="3e1b08c" hidden>
+              <div class="pd-video" data-ref="0ebe1a0" data-anim="opalMoveUp">
+                <a class="pd-video-link" href="https://www.youtube.com/watch?v=ZPvjmfZJZJw" data-video="ZPvjmfZJZJw" role="button" aria-label="Play video">
+                  <span class="pd-video-image"><img src="assets/images/original/project-details/project_single_bgvideo.jpg" width="1290" height="630" alt=""><span class="pd-video-content"><span class="pd-video-icon"><i class="atamisa-icon-play"></i></span></span></span>
+                </a>
+              </div>
+            </div>
+            <div class="pd-tab-panel" id="pd-panel-3" role="tabpanel" aria-labelledby="pd-tab-3" style="--order:3" data-ref="c622795" hidden>
+              <div class="pd-floorplans js-lightbox" data-ref="0dec8d4" data-anim="opalMoveUp">
+                <div class="swiper js-floorplans">
+                  <div class="swiper-wrapper">
+                    <div class="swiper-slide"><a class="pd-floorplan" href="assets/images/original/project-details/project_single_floor1.jpg" data-title="project_single_floor1"><img src="assets/images/original/project-details/project_single_floor1.jpg" width="1290" height="630" alt="project_single_floor1" loading="lazy"></a></div>
+                    <div class="swiper-slide"><a class="pd-floorplan" href="assets/images/original/project-details/project_single_floor2.jpg" data-title="project_single_floor2"><img src="assets/images/original/project-details/project_single_floor2.jpg" width="1290" height="630" alt="project_single_floor2" loading="lazy"></a></div>
+                    <div class="swiper-slide"><a class="pd-floorplan" href="assets/images/original/project-details/project_single_floor3.jpg" data-title="project_single_floor3"><img src="assets/images/original/project-details/project_single_floor3.jpg" width="1290" height="630" alt="project_single_floor3" loading="lazy"></a></div>
+                  </div>
+                </div>
+                <button class="at-swiper-button pd-floor-prev" type="button" aria-label="Previous"><i class="atamisa-icon-arrow-left"></i></button>
+                <button class="at-swiper-button pd-floor-next" type="button" aria-label="Next"><i class="atamisa-icon-arrow-right"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- P5 Map & location (Google Maps embed) -->
+      <section class="pd-map" data-ref="620bf57">
+        <h4 class="pd-h4 pd-map-title" data-ref="a46e925">map &amp; Location</h4>
+        <div class="pd-map-frame" data-ref="3014d34">
+          <iframe data-ref="8471d02" loading="lazy" src="https://maps.google.com/maps?q=London%20Eye%2C%20London%2C%20United%20Kingdom&amp;t=m&amp;z=10&amp;output=embed&amp;iwloc=near" title="London Eye, London, United Kingdom" aria-label="London Eye, London, United Kingdom"></iframe>
+        </div>
+      </section>
+
+      <!-- Post navigation (theme): previous / next project -->
+      <nav class="pd-post-nav" aria-label="Post Navigation" data-ref="#post-navigation@0">
+        <div class="pd-nav-previous" data-ref=".nav-previous@0">
+          <a href="project-details.html" rel="prev"><img src="assets/images/original/project-details/project_14-150x150.jpg" width="100" height="100" alt=""><span class="pd-nav-content"><span class="pd-nav-reader"><i class="atamisa-icon-angle-left"></i>Previous post</span><span class="pd-nav-title">The Orchid House</span></span></a>
+        </div>
+        <div class="pd-nav-next" data-ref=".nav-next@0">
+          <a href="project-details.html" rel="next"><span class="pd-nav-content"><span class="pd-nav-reader">Next post <i class="atamisa-icon-angle-right"></i></span><span class="pd-nav-title">The Palm Residence</span></span><img src="assets/images/original/project-details/project_16-150x150.jpg" width="90" height="90" alt=""></a>
+        </div>
+      </nav>
+    </div>
+  </div>
+</main>
+
+
+<!-- ===== Shared footer: same markup as components/footer.html ===== -->
+<!-- Footer (reference: Elementor template 76). -->
+<footer class="site-footer" data-ref="07b7dcd">
+  <div class="footer-overlay"></div>
+  <div class="footer-inner">
+    <div class="footer-marquee at-scrolling" data-ref="54d911d" data-speed="100">
+      <div class="scrolling-wrapper"><div class="scrolling-inner">
+        <div class="scrolling-item"><div class="scrolling-title"><a href="#" title="Grow your real estate business"><span>Grow your real estate business</span></a></div></div><div class="scrolling-item"><div class="scrolling-icon"><i class="atamisa-icon-asterisk-1"></i></div></div>
+      </div></div>
+    </div>
+
+    <div class="footer-card" data-ref="footer-card">
+      <div class="footer-brand" data-ref="235a961">
+        <a class="footer-logo" href="index.html" data-ref="1881623"><img src="assets/images/original/brand/logo.svg" width="164" height="36" alt="Atamisa"></a>
+        <p class="footer-follow" data-ref="7ac2bd9">Follow us:</p>
+        <div class="footer-social" data-ref="9cef87f">
+          <a href="#" aria-label="Facebook"><img src="assets/icons/original/facebook-f.svg" alt=""></a>
+          <a href="#" aria-label="X"><img src="assets/icons/original/x-twitter.svg" alt=""></a>
+          <a href="#" aria-label="Instagram"><img src="assets/icons/original/instagram.svg" alt=""></a>
+          <a href="#" aria-label="Pinterest"><i class="atamisa-icon-pinterest"></i></a>
+        </div>
+        <p class="footer-copy" data-ref="998f0e8">Copyright © 2026 <a href="#">Atamisa</a>. All rights reserved</p>
+        <p class="footer-copy" data-ref="abd4c46">Template Designed by <a href="#">Opal_WP</a></p>
+      </div>
+      <div class="footer-columns" data-ref="2f2d2ba">
+          <div class="footer-links">
+            <h4 class="footer-links-title"><img class="footer-square" src="assets/icons/original/square.svg" alt="" aria-hidden="true"><span>Quick links</span></h4>
+            <ul><li><a href="about.html">Overview</a></li><li><a href="#">Features</a></li><li><a href="#">Solutions</a></li><li><a href="#">Tutorials</a></li><li><a href="#">Pricing</a></li></ul>
+          </div>
+          <div class="footer-links">
+            <h4 class="footer-links-title"><img class="footer-square" src="assets/icons/original/square.svg" alt="" aria-hidden="true"><span>company</span></h4>
+            <ul><li><a href="about.html">About Us</a></li><li><a href="#">Careers</a></li><li><a href="blog.html">News</a></li><li><a href="#">Media Kit</a></li><li><a href="contact.html">Contact</a></li></ul>
+          </div>
+          <div class="footer-links">
+            <h4 class="footer-links-title"><img class="footer-square" src="assets/icons/original/square.svg" alt="" aria-hidden="true"><span>Resources</span></h4>
+            <ul><li><a href="blog.html">Blog</a></li><li><a href="#">Help Center</a></li><li><a href="#">Tutorials</a></li><li><a href="#">Support</a></li><li><a href="#">Services</a></li></ul>
+          </div>
+          <div class="footer-links">
+            <h4 class="footer-links-title"><img class="footer-square" src="assets/icons/original/square.svg" alt="" aria-hidden="true"><span>Collaborate</span></h4>
+            <ul><li><a href="#">Partners</a></li><li><a href="#">Partners Program</a></li><li><a href="#">Affiliate Program</a></li><li><a href="#">Community</a></li><li><a href="#">HR Partner Program</a></li></ul>
+          </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<a href="#" class="scrollup" aria-label="Scroll to top"><i class="atamisa-icon-arrow-up"></i></a>
+<!-- ===== end shared component ===== -->
+</div>
+
+<div class="video-lightbox" id="videoLightbox" aria-hidden="true">
+  <div class="video-lightbox-bg"></div>
+  <div class="video-lightbox-content"><button class="video-lightbox-close" type="button" aria-label="Close">&times;</button><div class="video-lightbox-frame"></div></div>
+</div>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/vendor/swiper-bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
