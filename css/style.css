@@ -1221,7 +1221,7 @@ a.contact-value:hover { color: var(--primary); }
   min-height: 600px;
   padding: 0 var(--gutter);
 }
-.page-title-overlay { position: absolute; inset: 0; background: #000; opacity: .6; }
+.page-title-overlay { position: absolute; inset: 0; background: #000; opacity: .3; } /* was .6; lighter so the brand banners read like the approved reference */
 .page-title-inner { position: relative; z-index: 1; width: 100%; max-width: var(--container); margin: 0 auto 60px; }
 .page-title {
   margin: 0 0 170px;
@@ -1864,6 +1864,11 @@ a.contact-value:hover { color: var(--primary); }
 @media (min-width: 1025px) {
   .blog-primary { float: left; width: calc(100% - 410px); }
   .blog-sidebar { float: right; width: 330px; }
+  /* Blog listing + blog detail pages: sidebar sticks 40px below the viewport top and stops at the end of .blog-archive.
+     The header is absolute (not fixed), so no header offset is needed. Ancestors have no overflow/transform
+     that would block sticky (html overflow-x: hidden is propagated to the viewport; body uses overflow-x: clip). */
+  .page-blog .blog-sidebar,
+  .page-blog-details .blog-sidebar { position: sticky; top: 40px; }
 }
 
 /* 26.1 Post card (article.article-default) */
@@ -2061,3 +2066,4 @@ a.contact-value:hover { color: var(--primary); }
 .ct-form input::placeholder, .ct-form textarea::placeholder { color: var(--text); }
 .ct-form-button p { margin: 0; }
 .ct-form-button .at-button { margin-top: 10px; padding: 20px 36px; }
+
