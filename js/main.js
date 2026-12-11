@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Atamisa – static replica · main.js (shared by every page)
+   PR Ventures – static replica · main.js (shared by every page)
    Re-implements the reference's interactions without jQuery/Elementor:
    1. Scroll-in animations          7. FAQ accordion
    2. Counters                      8. Property-values tabs (+ mobile accordion)

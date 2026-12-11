@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Atamisa – Homepage 01 replica
+   PR Ventures – Homepage 01 replica
    style.css : tokens, base, shared components, header, sections, footer.
    Breakpoint overrides live in responsive.css (reference breakpoints:
    1366 / 1200 / 1024 / 880 / 767, max-width).
@@ -1107,7 +1107,7 @@ a.contact-value:hover { color: var(--primary); }
 .site-footer {
   position: relative;
   padding: 0 var(--gutter);
-  background-image: url("../assets/images/original/footer/ft1-bg.jpg");
+  background-image: url("../assets/images/prventures/footer-bg.jpg");
   background-position: center center;
   background-repeat: no-repeat;
   background-size: cover;

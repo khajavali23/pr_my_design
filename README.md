@@ -1,4 +1,4 @@
-# Atamisa – static template
+# PR Ventures – static template
 
 Pure HTML5 + CSS3 + JavaScript + Bootstrap 5 (+ Swiper 8.4.5 for sliders). No build step, no backend.
 
