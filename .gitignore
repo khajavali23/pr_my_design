@@ -1,0 +1,6 @@
+# Brand source documents: kept local, not published
+*.pdf
+*.pptx
+
+# macOS system files
+.DS_Store
