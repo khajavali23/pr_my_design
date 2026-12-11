@@ -1115,7 +1115,7 @@ a.contact-value:hover { color: var(--primary); }
 .footer-overlay { position: absolute; inset: 0; background-color: #000; opacity: .5; }
 .footer-inner { display: flow-root; position: relative; z-index: 1; max-width: var(--container-wide); margin: 0 auto; }
 .footer-marquee { padding: 120px 0; }
-.footer-marquee .scrolling-inner { --marquee-duration: 100s; align-items: center; }
+.footer-marquee .scrolling-inner { --marquee-duration: 45s; align-items: center; }
 .footer-marquee .scrolling-item { padding: 0 30px; }
 .footer-marquee .scrolling-title, .footer-marquee .scrolling-title a {
   display: block;
