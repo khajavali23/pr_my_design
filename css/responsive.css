@@ -90,10 +90,12 @@
   .footer-marquee .scrolling-title, .footer-marquee .scrolling-title a { font-size: 80px; }
   .page-title-bar { min-height: 400px; }
   .page-title { font-size: 58px; margin-bottom: 80px; }
+  .page-title-tagline { margin-bottom: 60px; font-size: 13px; }
 }
 @media (max-width: 1200px) and (min-width: 1025px) {
   .page-title-bar { min-height: 500px; }
   .page-title { margin-bottom: 100px; }
+  .page-title-tagline { margin-bottom: 80px; }
 }
 
 /* ≤880 --------------------------------------------------------------------- */
@@ -192,12 +194,15 @@
   .footer-marquee .scrolling-title, .footer-marquee .scrolling-title a { font-size: 60px; }
   .scrolling-icon { font-size: 30px; }
   .footer-card { flex-wrap: wrap; padding: 40px 20px; }
+  .footer-bottom { flex-direction: column; align-items: flex-start; }
   .footer-brand, .footer-columns { width: 100%; }
   .footer-logo { margin-bottom: 30px; }
   .footer-columns { grid-template-columns: repeat(2, 1fr); gap: 30px 15px; }
 
   .page-title-bar { min-height: 350px; padding: 0 15px; }
   .page-title { font-size: 48px; margin-bottom: 60px; }
+  .page-title-tagline { margin-bottom: 40px; font-size: 12px; letter-spacing: .22em; }
+  .page-title-chip { padding: 8px 14px; font-size: 13px; }
   .page-title-inner { margin-bottom: 30px; }
 }
 
