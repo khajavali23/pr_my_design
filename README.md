@@ -8,20 +8,25 @@ Pure HTML5 + CSS3 + JavaScript + Bootstrap 5 (+ Swiper 8.4.5 for sliders). No bu
     open http://127.0.0.1:8000/index.html
 Opening `index.html` directly from disk also works; only the YouTube embeds need a network connection.
 
-## Pages (9 in scope, all built)
-    index.html               ✓ Homepage 01
-    about.html               ✓ About Us (reference /about-us/)
-    business.html            ✓ Business (reference /our-services-01/, Services Style 01)
-    projects.html            ✓ Projects listing (reference /projects/, Style 1)
-    gallery.html             ✓ Gallery (reference /projects/?project_style=2, Style 2)
-    project-details.html     ✓ Project details (reference /projects/lakeview-villa/)
-    blog.html                ✓ Blog listing (reference /blog/, Blog Standard + sidebar)
-    blog-details.html        ✓ Blog details (reference /biophilic-design-bringing-nature-indoors-in-modern-spaces/)
-    contact.html             ✓ Contact Us (reference /contact-us/)
+## Pages
+    index.html                         Home (stays at the root)
+    404.html                           Not-found page (root; uses <base href="/">)
+    about.html                         About
+    business.html                      Business
+    contact.html                       Contact
+    gallery.html                       Gallery
+    projects.html                              Projects listing
+    projects/project-details.html             Dyuloka
+    projects/project-navavana.html            Ursava
+    blog.html                                      Blog listing
+    blog/blog-land-planning.html              Post
+    blog/blog-plotted-communities.html            Post
+    blog/blog-ready-mix-concrete.html             Post
 
 ## Structure
-    index.html, about.html …  standalone pages (header + footer markup inlined in each)
-    components/              Shared markup, kept as plain HTML for reference/copying:
+    Pages are standalone (header + footer markup inlined in each). Paths are relative:
+    pages in blog/ and projects/ use ../../.
+    components/    Shared markup, kept as plain HTML for reference/copying:
       header.html            header, mega menu, dropdowns, mobile drawer
       footer.html            footer + scroll-to-top button
       page-title.html        inner-page title banner (for the inner pages)

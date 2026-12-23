@@ -61,6 +61,7 @@
   .header-cta .at-button { padding: 13px 15px; border-radius: 5px; }
 
   .hero { min-height: 800px; padding-top: 180px; padding-bottom: 80px; }
+  .hero .at-overlay { background: rgba(0,0,0,.62); }   /* text sits on the truck on small screens */
   .hero-title { max-width: 600px; font-size: 84px; }
   .hero-row { margin-bottom: 60px; }
   .video-title { font-size: 84px; }

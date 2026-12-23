@@ -142,7 +142,7 @@
   <!-- B3 MARQUEE (as About, but this page sets the title in Roboto, no capitalize, desktop sizes on mobile) -->
   <div class="ab-marquee bz-marquee at-scrolling" data-ref="9c19d83" data-speed="100">
     <div class="scrolling-wrapper"><div class="scrolling-inner" data-ref="22b0c09">
-      <div class="scrolling-item"><div class="scrolling-title"><a href="#" title="PR Ventures: Building Beyond Boundaries"><span>PR Ventures: Building Beyond Boundaries</span></a></div></div><div class="scrolling-item"><div class="scrolling-icon"><i class="atamisa-icon-asterisk-1"></i></div></div><div class="scrolling-item"><div class="scrolling-title"><a href="#" title="PR Ventures: Building Beyond Boundaries"><span>PR Ventures: Building Beyond Boundaries</span></a></div></div><div class="scrolling-item"><div class="scrolling-icon"><i class="atamisa-icon-asterisk-1"></i></div></div><div class="scrolling-item"><div class="scrolling-title"><a href="#" title="PR Ventures: Building Beyond Boundaries"><span>PR Ventures: Building Beyond Boundaries</span></a></div></div><div class="scrolling-item"><div class="scrolling-icon"><i class="atamisa-icon-asterisk-1"></i></div></div>
+      <div class="scrolling-item"><div class="scrolling-title"><a href="#" title="PR Ventures: Building Beyond Boundaries"><span><span class="mq-word">PR</span> <span class="mq-word">Ventures:</span> <span class="mq-word">Building</span> <span class="mq-word">Beyond</span> <span class="mq-word">Boundaries</span></span></a></div></div><div class="scrolling-item"><div class="scrolling-icon"><i class="atamisa-icon-asterisk-1"></i></div></div><div class="scrolling-item"><div class="scrolling-title"><a href="#" title="PR Ventures: Building Beyond Boundaries"><span><span class="mq-word">PR</span> <span class="mq-word">Ventures:</span> <span class="mq-word">Building</span> <span class="mq-word">Beyond</span> <span class="mq-word">Boundaries</span></span></a></div></div><div class="scrolling-item"><div class="scrolling-icon"><i class="atamisa-icon-asterisk-1"></i></div></div><div class="scrolling-item"><div class="scrolling-title"><a href="#" title="PR Ventures: Building Beyond Boundaries"><span><span class="mq-word">PR</span> <span class="mq-word">Ventures:</span> <span class="mq-word">Building</span> <span class="mq-word">Beyond</span> <span class="mq-word">Boundaries</span></span></a></div></div><div class="scrolling-item"><div class="scrolling-icon"><i class="atamisa-icon-asterisk-1"></i></div></div>
     </div></div>
   </div>
 
@@ -187,6 +187,60 @@
     </div>
   </section>
 
+  <!-- B4b TWO BUSINESSES: pinned scroll story. The frame grows to full screen, then PR CONMIX is revealed through a growing circle.
+       main.js (initBizStory) sets --grow and --reveal from scroll progress; below 768px or with reduced motion it shows two stacked cards. -->
+  <section class="bz-story js-bz-story" data-ref="bzstory" aria-label="Our two businesses">
+    <div class="bz-story-pin">
+      <div class="bz-story-intro">
+        <div class="at-eyebrow is-light"><i class="atamisa-icon-square-1"></i><span>Two businesses</span></div>
+        <p class="bz-story-intro-title">One Vision,<br><span>Built Two Ways</span></p>
+      </div>
+
+      <div class="bz-story-frame">
+        <canvas class="bz-gl" aria-hidden="true"></canvas>
+        <div class="bz-layer bz-layer-a">
+          <div class="bz-layer-img" style="background-image:url('assets/images/prventures/gallery/gallery-dyuloka-aerial.jpg?v=2')"></div>
+          <div class="bz-layer-shade"></div>
+          <span class="bz-layer-word" aria-hidden="true">Land</span>
+          <div class="bz-layer-body">
+            <span class="bz-layer-eyebrow"><b>01</b> Real Estate</span>
+            <h3 class="bz-layer-title">Villa plots &amp;<br>farm villas</h3>
+            <p class="bz-layer-text">Premium villa plots near Doddaballapur and farm villas in a tropical-forest setting.</p>
+            <ul class="bz-layer-stats">
+              <li><strong data-count="42">42</strong><span>Residential plots at Dyuloka</span></li>
+              <li><strong>BMRDA</strong><span>DPA approved layout</span></li>
+              <li><strong data-count="9" data-pad="2">09</strong><span>Villa plots at Ursava</span></li>
+            </ul>
+            <a class="at-button" href="projects.html"><span class="at-button-text">Explore Projects</span><span class="at-button-icon"><span class="icon-hover"><i class="atamisa-icon-arrow-right-up"></i></span><span class="icon-default"><i class="atamisa-icon-arrow-right-up"></i></span></span></a>
+          </div>
+        </div>
+        <div class="bz-layer bz-layer-b">
+          <div class="bz-layer-img" style="background-image:url('assets/images/prventures/business/bz-story-conmix-truck.jpg')"></div>
+          <div class="bz-layer-shade"></div>
+          <span class="bz-layer-word" aria-hidden="true">Concrete</span>
+          <div class="bz-layer-body">
+            <span class="bz-layer-eyebrow"><b>02</b> PR CONMIX</span>
+            <h3 class="bz-layer-title">Ready-mix<br>concrete</h3>
+            <p class="bz-layer-text">Produced to client specification and delivered across Bengaluru by transit mixer.</p>
+            <ul class="bz-layer-stats">
+              <li><strong>M10–M30</strong><span>Concrete mix grades</span></li>
+              <li><strong>Batch</strong><span>Plant, set mix designs</span></li>
+              <li><strong>Fleet</strong><span>Transit mixer delivery</span></li>
+            </ul>
+            <a class="at-button" href="tel:+919844557731"><span class="at-button-text">Call PR CONMIX</span><span class="at-button-icon"><span class="icon-hover"><i class="atamisa-icon-arrow-right-up"></i></span><span class="icon-default"><i class="atamisa-icon-arrow-right-up"></i></span></span></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="bz-story-rail" aria-hidden="true">
+        <span class="bz-rail-item is-a">01 <em>Real Estate</em></span>
+        <span class="bz-rail-track"><span class="bz-rail-fill"></span></span>
+        <span class="bz-rail-item is-b">02 <em>PR CONMIX</em></span>
+      </div>
+      <span class="bz-story-hint" aria-hidden="true"><i class="atamisa-icon-arrow-down"></i> Scroll</span>
+    </div>
+  </section>
+
   <!-- B5 HOW WE WORK (same as About): sticky intro column (desktop) + 4 step cards -->
   <section class="ab-process" data-ref="bc9c318">
     <div class="ab-process-inner">
@@ -195,7 +249,12 @@
         <h2 class="at-h2 ab-process-title" data-ref="48647f3" data-anim="opalMoveUp">Understand How We Build Success</h2>
         <div class="ab-process-text" data-ref="169303c" data-anim="opalMoveUp"><p>A disciplined process, from meticulous mix design and material testing to accurate batching and dependable on-site delivery, ensures every load consistently meets the specification.</p></div>
         <div class="at-button-wrap ab-process-button" data-ref="ab3351a" data-anim="opalMoveUp"><a class="at-button" href="contact.html"><span class="at-button-text">Join us now</span><span class="at-button-icon"><span class="icon-hover"><i class="atamisa-icon-arrow-right-up"></i></span><span class="icon-default"><i class="atamisa-icon-arrow-right-up"></i></span></span></a></div>
-        <figure class="ab-process-image" data-ref="cf2e927"><img src="assets/images/prventures/business/bz-process-pr.png" width="900" height="613" alt="PR CONMIX batching plant" loading="lazy"></figure>
+        <figure class="ab-process-image bz-process-visual" data-ref="cf2e927">
+          <div class="bzpv-main"><img src="assets/images/prventures/business/bz-service-pr-batch-plant.jpg" width="1300" height="951" alt="PR CONMIX batching plant with cement silos" loading="lazy"></div>
+          <div class="bzpv-card"><img src="assets/images/prventures/business/bz-service-pr-ready-mix.jpg" width="1300" height="951" alt="PR Ventures transit mixer" loading="lazy"></div>
+          <div class="bzpv-badge"><strong>M10–M30</strong><span>Mix grades</span></div>
+          <figcaption class="bzpv-tag"><i class="atamisa-icon-square-1"></i>PR CONMIX batching plant</figcaption>
+        </figure>
       </div>
       <div class="ab-process-steps" data-ref="1aec4a1">
         <div class="ab-step" data-ref="a44cd1d" data-anim="opalMoveUp">
@@ -252,11 +311,11 @@
           </div>
           <div class="footer-links">
             <h4 class="footer-links-title"><img class="footer-square" src="assets/icons/original/square.svg" alt="" aria-hidden="true"><span>Projects</span></h4>
-            <ul><li><a href="projects.html">All Projects</a></li><li><a href="project-details.html">Dyuloka Layout</a></li><li><a href="project-navavana.html">Ursava Homes</a></li></ul>
+            <ul><li><a href="projects.html">All Projects</a></li><li><a href="projects/project-details.html">Dyuloka Layout</a></li><li><a href="projects/project-navavana.html">Ursava Homes</a></li></ul>
           </div>
           <div class="footer-links">
             <h4 class="footer-links-title"><img class="footer-square" src="assets/icons/original/square.svg" alt="" aria-hidden="true"><span>Insights</span></h4>
-            <ul><li><a href="blog-land-planning.html">Land Planning</a></li><li><a href="blog-ready-mix-concrete.html">Concrete Tips</a></li><li><a href="blog-plotted-communities.html">Plot Buying</a></li></ul>
+            <ul><li><a href="blog/blog-land-planning.html">Land Planning</a></li><li><a href="blog/blog-ready-mix-concrete.html">Concrete Tips</a></li><li><a href="blog/blog-plotted-communities.html">Plot Buying</a></li></ul>
           </div>
           <div class="footer-links">
             <h4 class="footer-links-title"><img class="footer-square" src="assets/icons/original/square.svg" alt="" aria-hidden="true"><span>Connect</span></h4>
