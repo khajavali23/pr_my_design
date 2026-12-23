@@ -12,12 +12,13 @@ Opening `index.html` directly from disk also works; only the YouTube embeds need
     index.html                         Home (stays at the root)
     404.html                           Not-found page (root; uses <base href="/">)
     about.html                         About
-    business.html                      Business
+    ventures.html                      Our Ventures (group overview)
+    pr-conmix.html                     PR CONMIX
+    farmland-villa-projects.html       Farmland & Villa Projects
     contact.html                       Contact
     gallery.html                       Gallery
-    projects.html                              Projects listing
-    projects/project-details.html             Dyuloka
-    projects/project-navavana.html            Ursava
+    projects/dyuloka.html                     Dyuloka
+    projects/ursava.html                      Ursava
     blog.html                                      Blog listing
     blog/blog-land-planning.html              Post
     blog/blog-plotted-communities.html            Post
@@ -25,7 +26,8 @@ Opening `index.html` directly from disk also works; only the YouTube embeds need
 
 ## Structure
     Pages are standalone (header + footer markup inlined in each). Paths are relative:
-    pages in blog/ and projects/ use ../../.
+    pages in blog/ and projects/ use ../. business.html, projects.html, project-details.html and
+    project-navavana.html only redirect to the new pages.
     components/    Shared markup, kept as plain HTML for reference/copying:
       header.html            header, mega menu, dropdowns, mobile drawer
       footer.html            footer + scroll-to-top button
