@@ -429,3 +429,36 @@
   .ct-form-row .column-50 { width: 100%; }
   .ct-form input, .ct-form textarea { padding: 15px; }
 }
+
+/* Phones: nothing may be wider than the screen, and big words never break ---- */
+@media (max-width: 767px) {
+  .header-inner { gap: 15px; }
+  .header-brand { flex: 0 1 auto; min-width: 0; margin-right: 0; }
+  .header-actions { margin-left: 0; }
+  .site-logo img { max-width: 100%; object-fit: contain; object-position: left center; }
+  .pv-hero-title { font-size: min(52px, 15.5vw); }
+  .why-text { width: 100%; max-width: 300px; flex-shrink: 1; }
+  .footer-social { flex-wrap: wrap; }
+}
+@media (max-width: 340px) {
+  .ab-step-title { font-size: 26px; }
+  .service-title a { column-gap: 20px; }
+  .service-title, .pv-service-label { font-size: 24px; }
+}
+@media (max-width: 290px) {
+  .ab-step { padding-left: 12px; padding-right: 12px; }
+  .ab-step-box { min-width: 0; }
+  .ab-step-title { font-size: 19px; }
+}
+
+/* Six menu links: keep each on one line and tighten the gaps on smaller laptops */
+.main-navigation ul.menu > li.menu-item > a { white-space: nowrap; }
+@media (min-width: 1201px) and (max-width: 1366px) {
+  .main-navigation ul.menu > li.menu-item > a { padding-left: 12px; padding-right: 12px; }
+  .header-brand { margin-right: 20px; }
+  .header-actions { margin-left: 20px; }
+  .venture-menu { margin-left: 50px; } /* keeps the dropdown inside the screen */
+}
+@media (min-width: 1025px) and (max-width: 1100px) {
+  .main-navigation ul.menu > li.menu-item > a { padding-left: 14px; padding-right: 14px; }
+}

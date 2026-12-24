@@ -1,4 +1,4 @@
-/* Gallery page "All in one mix": the gallery photos wrap around the drum of the real PR CONMIX truck, the drum lifts off
+/* Gallery page "All in one mix": the gallery photos wrap around the body of the PR Ventures tipper truck, then lift off as a drum
    and turns, then unrolls into a flat wall of nine pictures. Photos are read from the gallery grid below, so new ones join in.
    Scroll progress p (0 to 1) drives it. Reduced motion or no JS: a normal block with the truck photo and the text. */
 (function () {
@@ -7,7 +7,7 @@
   if (!sec || src.length < 9 || !window.CSS || !CSS.supports('transform-style', 'preserve-3d')) return;
   var pin = sec.querySelector('.pv-drum-pin'), truck = sec.querySelector('.pv-drum-truck'), obj = sec.querySelector('.pv-drum-obj');
   var steps = [].slice.call(sec.querySelectorAll('.pv-drum-steps li')), still = window.matchMedia('(prefers-reduced-motion: reduce)');
-  var ROWS = 9, TURNS = 13, DRUM = { x: .335, y: .33, len: .3 };     // DRUM: where the real drum sits in the truck photo
+  var ROWS = 9, TURNS = 13, DRUM = { x: .67, y: .41, len: .5 };     // DRUM: where the tipper body sits in the truck photo
   var tiles = [], W = 0, H = 0, t = 0, h = 0, R = 0, ox = 0, oy = 0, box = null, cur = 0, live = false, seen = false, raf = 0, active = -1;
 
   function clamp(v) { return v < 0 ? 0 : v > 1 ? 1 : v; }
@@ -34,11 +34,11 @@
   function draw(p) {
     var wrap = seg(p, .07, .15), lift = io(seg(p, .12, .32)), u = io(seg(p, .66, .88)), k = Math.max(1e-4, 1 - u);
     var turn = TURNS * soft(seg(p, .04, .7)), taper = 15 * (1 - u), helix = .3 * (1 - soft(seg(p, .58, .72)));
-    truck.style.transform = 'scale(' + (1 + .3 * seg(p, 0, .3)).toFixed(4) + ')'; truck.style.transformOrigin = DRUM.x * 100 + '% ' + DRUM.y * 100 + '%';
+    truck.style.transform = 'scale(' + (1 + .03 * seg(p, 0, .3)).toFixed(4) + ')'; truck.style.transformOrigin = DRUM.x * 100 + '% ' + DRUM.y * 100 + '%';
     truck.style.opacity = (1 - seg(p, .17, .29)).toFixed(3);
     var s0 = box.w * DRUM.len / (t * 3), x = mix(box.x + box.w * DRUM.x, ox, lift), y = mix(box.y + box.h * DRUM.y, oy, lift);
     var swing = Math.sin(seg(p, .3, .66) * Math.PI);
-    obj.style.transform = 'translate3d(' + x.toFixed(1) + 'px,' + y.toFixed(1) + 'px,0) scale(' + mix(s0 * (1 + .3 * seg(p, 0, .3)), .88 + .12 * u, lift).toFixed(4) + ') rotateZ(' + (mix(12, -9, lift) * (1 - u)).toFixed(2) + 'deg) rotateY(' + ((mix(20, -16, lift) + 26 * swing) * (1 - u)).toFixed(2) + 'deg)';
+    obj.style.transform = 'translate3d(' + x.toFixed(1) + 'px,' + y.toFixed(1) + 'px,0) scale(' + mix(s0 * (1 + .03 * seg(p, 0, .3)), .88 + .12 * u, lift).toFixed(4) + ') rotateZ(' + (mix(1, -9, lift) * (1 - u)).toFixed(2) + 'deg) rotateY(' + ((mix(0, -16, lift) + 26 * swing) * (1 - u)).toFixed(2) + 'deg)';
     obj.style.visibility = wrap > 0 ? 'visible' : 'hidden';
     var step = 2 * Math.PI / ROWS;
     tiles.forEach(function (o) {
