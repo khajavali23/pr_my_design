@@ -2480,19 +2480,6 @@ a:hover > .vm-go, a:focus-visible > .vm-go { background: var(--primary); transfo
 .pv-cta-actions { display: flex; flex-wrap: wrap; flex-shrink: 0; gap: 14px; }
 
 /* Group structure */
-.pv-structure .section-head { margin-bottom: 40px; }
-.pv-tree { display: grid; grid-template-columns: 320px 1fr; gap: 0 60px; }
-.pv-tree strong { display: block; font-family: var(--font-heading); font-weight: 500; letter-spacing: -.02em; color: var(--accent); }
-.pv-tree-parent { display: flex; flex-direction: column; justify-content: flex-end; min-height: 380px; padding: 32px; border-radius: 28px; background: var(--primary); color: #3c4a29; }
-.pv-tree-parent strong { font-size: 40px; line-height: 1.1; }
-.pv-tree-branches { display: flex; flex-direction: column; justify-content: center; }
-.pv-tree-branch { padding: 30px 0; border-top: 1px solid var(--border); }
-.pv-tree-branch:last-child { border-bottom: 1px solid var(--border); }
-.pv-tree-division strong { font-size: clamp(28px, 3vw, 40px); line-height: 1.2; transition: color .25s ease; }
-.pv-tree-division span { color: var(--text); }
-.pv-tree-division:hover strong, .pv-tree-branch li a:hover { color: #5c8f1f; }
-.pv-tree-branch ul { display: flex; flex-wrap: wrap; gap: 12px 40px; margin-top: 20px; }
-.pv-tree-branch li a { display: flex; align-items: center; gap: 12px; font-family: var(--font-heading); font-size: 20px; font-weight: 500; }
 
 /* PR CONMIX */
 .pv-grades-title { margin-bottom: 22px; font-size: 24px; }
@@ -2524,15 +2511,11 @@ a:hover > .vm-go, a:focus-visible > .vm-go { background: var(--primary); transfo
 
 @media (max-width: 1024px) {
   .pv-cta-inner { flex-direction: column; align-items: flex-start; padding: 40px; gap: 30px; }
-  .pv-tree { grid-template-columns: 220px 1fr; gap: 0 36px; }
-  .pv-tree-parent strong { font-size: 30px; }
   .pv-split-grid { grid-template-columns: 1fr; gap: 50px; }
   .pv-photos-grid { height: 460px; }
 }
 @media (max-width: 767px) {
   .pv-cta-inner { padding: 32px 22px; border-radius: 22px; }
-  .pv-tree { grid-template-columns: 1fr; gap: 14px; }
-  .pv-tree-parent { min-height: 150px; padding: 24px; border-radius: 22px; }
   .pv-grades ul { grid-template-columns: repeat(2, 1fr); }
   .pv-grades li { min-height: 96px; padding: 18px; }
   .pv-grades li + li { border-left: 0; }
@@ -2901,3 +2884,51 @@ color: var(--primary);
 
 /* Blog page: the whole truck stays visible */
 .article-default .post-thumbnail img.is-truck { object-position: 50% 85%; }
+
+/* Our Ventures: group structure (text and flowing lines: one stream leaves PR Ventures and divides into the businesses) */
+.pv-structure { margin-bottom: 0; padding: 90px 0 max(385px, 29vw); background: url("../assets/images/prventures/ventures/group-scene.webp") 27% 100% / max(100%, 1300px) auto no-repeat, linear-gradient(180deg, #fff 0, #f4f8ec 45%, #eef4e0 100%); }
+.pv-structure .section-head { margin-bottom: 30px; }
+.pv-structure-note { margin: 12px 0 90px; padding: 0 20px; text-align: center; font-size: 13px; line-height: 1.5; color: #6b6762; }
+.pv-flow { position: relative; height: 480px; }
+.pv-flow svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.pv-flow .is-tall { display: none; }
+.pv-flow path { fill: none; vector-effect: non-scaling-stroke; transition: opacity .35s ease; }
+.pv-flow .s-mix { stroke: #1b1a18; }
+.pv-flow .s-land { stroke: var(--primary); }
+.pv-flow .s-run { stroke: #fff; stroke-width: 2px; stroke-dasharray: 12 14; animation: pv-flow-run 2.6s linear infinite; }
+.pv-flow .s-land.s-run { stroke: #1b1a18; }
+@keyframes pv-flow-run { to { stroke-dashoffset: -52; } }
+.pv-flow-item { position: absolute; transform: translateY(-50%); color: var(--text); }
+.pv-flow strong { display: block; font-family: var(--font-heading); font-weight: 500; letter-spacing: -.03em; line-height: 1.08; color: var(--accent); }
+.pv-flow strong i { display: inline-block; margin-left: 10px; font-size: .55em; vertical-align: .25em; transition: transform .3s ease; }
+.pv-flow a:hover strong i { transform: translate(4px, -4px); }
+.pv-flow-item small { display: block; margin-top: 10px; font-size: 16px; line-height: 1.5; }
+.pv-flow .f-root { left: 0; top: 50%; width: 25%; }
+.pv-flow .f-root strong { font-size: clamp(34px, 4.1vw, 60px); }
+.pv-flow .f-mix { left: 45%; top: 100px; width: 50%; }
+.pv-flow .f-land { left: 45%; top: 350px; width: 25%; }
+.pv-flow .f-mix strong, .pv-flow .f-land strong { font-size: clamp(26px, 3vw, 44px); }
+.pv-flow .f-dyuloka, .pv-flow .f-ursava { left: 84%; width: 16%; }
+.pv-flow .f-dyuloka { top: 270px; }
+.pv-flow .f-ursava { top: 430px; }
+.pv-flow .f-dyuloka strong, .pv-flow .f-ursava strong { font-size: clamp(22px, 2.1vw, 30px); }
+.pv-flow .f-dyuloka small, .pv-flow .f-ursava small { margin-top: 4px; }
+.pv-flow:has(.f-mix:hover, .f-mix:focus-visible) .s-land, .pv-flow:has(.f-land:hover, .f-land:focus-visible, .f-dyuloka:hover, .f-dyuloka:focus-visible, .f-ursava:hover, .f-ursava:focus-visible) .s-mix { opacity: .15; }
+@media (max-width: 767px) {
+  .pv-structure-note { margin-bottom: 56px; }
+  .pv-structure { padding: 60px 0 285px; background-size: 960px auto, auto; background-position: 17.5% 100%, 0 0; }
+  .pv-flow { height: 560px; }
+  .pv-flow .is-wide { display: none; }
+  .pv-flow .is-tall { display: block; width: 90px; height: 560px; }
+  .pv-flow .f-root { top: 30px; width: 100%; }
+  .pv-flow .f-root strong { font-size: 42px; }
+  .pv-flow .f-mix, .pv-flow .f-land { left: 66px; width: auto; right: 0; }
+  .pv-flow .f-mix { top: 175px; }
+  .pv-flow .f-land { top: 315px; }
+  .pv-flow .f-mix strong, .pv-flow .f-land strong { font-size: clamp(20px, 6.4vw, 28px); }
+  .pv-flow .is-tall .s-land.s-run { display: none; }
+  .pv-flow .f-dyuloka, .pv-flow .f-ursava { left: 102px; width: auto; right: 0; }
+  .pv-flow .f-dyuloka { top: 435px; }
+  .pv-flow .f-ursava { top: 525px; }
+}
+@media (prefers-reduced-motion: reduce) { .pv-flow .s-run { display: none; } }
