@@ -2378,19 +2378,18 @@ a:hover > .vm-go, a:focus-visible > .vm-go { background: var(--primary); transfo
 .mobile-navigation .pv-status { margin-left: 8px; vertical-align: middle; font-size: 11px; }
 
 /* Hero */
-.pv-hero { position: relative; display: flex; align-items: center; min-height: max(700px, min(100svh, 980px)); margin-bottom: 0; overflow: hidden; background: #14180f; }
-.pv-hero-land { position: absolute; inset: 0 40% 0 0; }
-.pv-hero-land::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(12,18,8,.86), rgba(12,18,8,.62)); }
-.pv-hero-concrete, .pv-hero-stripes { position: absolute; inset: 0 0 0 43%; clip-path: polygon(24% 0, 100% 0, 100% 100%, 0 100%); }
-.pv-hero-concrete[style] { background-position: 100% 60%; }
-.pv-hero::after { content: ""; position: absolute; inset: 0 0 auto; height: 230px; background: linear-gradient(to bottom, rgba(0,0,0,.72), rgba(0,0,0,.45) 45%, rgba(0,0,0,0)); pointer-events: none; }   /* keeps the menu readable */
-.pv-hero-stripes { transform: translateX(-26px); background: #F04B2D; }
+.pv-hero { position: relative; display: flex; align-items: center; min-height: max(700px, min(100svh, 980px)); margin-bottom: 0; overflow: hidden; background: #0d0d0d; }
+/* one wide picture: calm sky on the left for the text, the whole mixer truck on the right */
+.pv-hero-photo { position: absolute; inset: 0; background: url('../assets/images/prventures/hero-mixer.webp') 100% 100% / cover no-repeat; }
+.pv-hero-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(0,0,0,.8), rgba(0,0,0,.68) 26%, rgba(0,0,0,.3) 40%, rgba(0,0,0,0) 52%); }   /* black shade behind the text only */
 .pv-hero-inner { position: relative; z-index: 1; width: 100%; max-width: calc(var(--container-wide) + 60px); margin: 0 auto; padding: 130px var(--gutter) 70px; }
-.pv-hero-copy { width: min(620px, 46%); }
+.pv-hero-copy { width: min(620px, 46%); text-shadow: 0 1px 10px rgba(0,0,0,.35); }
+.pv-hero-copy .at-button { text-shadow: none; }
 .pv-hero .at-eyebrow { color: #fff; text-transform: none; }
 .pv-hero-title { margin-bottom: 26px; font-size: clamp(52px, 6.1vw, 104px); line-height: 1; letter-spacing: -.035em; color: #fff; text-wrap: balance; }
-.pv-hero-lead { max-width: 460px; margin-bottom: 38px; font-size: 19px; line-height: 1.55; color: rgba(255,255,255,.86); }
+.pv-hero-lead { max-width: 460px; margin-bottom: 38px; font-size: 19px; line-height: 1.55; color: #fff; }
 .pv-hero-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
+.pv-hero-cta > a { display: inline-flex; align-items: center; justify-content: center; width: 210px; height: 50px; padding-left: 0; padding-right: 0; }   /* both buttons the same size */
 .pv-ghost { display: inline-flex; padding: 14px 25px; border: 1px solid rgba(255,255,255,.5); border-radius: 30px; font-family: var(--font-heading); font-size: 14px; font-weight: 600; line-height: 20px; color: #fff; transition: background .3s ease, color .3s ease; }
 .pv-ghost:hover { background: #fff; color: var(--accent); }
 .pv-textlink { display: inline-block; margin-top: 18px; padding-bottom: 2px; border-bottom: 1px solid currentColor; font-family: var(--font-heading); font-weight: 600; color: var(--accent); }
@@ -2432,11 +2431,13 @@ a:hover > .vm-go, a:focus-visible > .vm-go { background: var(--primary); transfo
 .pv-ventures .at-h2, .pv-projects .at-h2 { text-transform: none; text-wrap: balance; }
 
 @media (max-width: 1024px) {
-  .pv-hero-copy { width: min(560px, 60%); }
-  .pv-hero-land { right: 25%; }
-  .pv-hero-lead { max-width: 380px; }
-  .pv-hero-concrete[style] { background-position: 78% 60%; }
-  .pv-hero-concrete, .pv-hero-stripes { left: 54%; }
+  /* tablets and phones: text on top, the whole truck below it */
+  .pv-hero { display: block; min-height: 0; padding-bottom: 50vw; }
+  .pv-hero { background: #0a4680; }
+  .pv-hero-photo { background-image: url('../assets/images/prventures/hero-mixer-small.webp'); background-size: 100% auto; }   /* tall picture: the sky runs up behind the text */
+  .pv-hero-photo::after { background: linear-gradient(to top, rgba(0,0,0,0) 46vw, rgba(0,0,0,.42) 64vw, rgba(0,0,0,.5)); }
+  .pv-hero-inner { padding-top: 160px; padding-bottom: 40px; }
+  .pv-hero-copy { width: min(620px, 100%); }
   .pv-venture { height: 760px; }
   .pv-venture-img { height: 45%; }
   .pv-venture::after { background: linear-gradient(to top, #1b1a18 55.2%, rgba(27,26,24,0) 66%); }
@@ -2447,12 +2448,10 @@ a:hover > .vm-go, a:focus-visible > .vm-go { background: var(--primary); transfo
   .pv-project, .pv-project.is-flipped { grid-template-columns: 1fr 1fr; gap: 36px; }
 }
 @media (max-width: 767px) {
-  .pv-hero { display: block; min-height: 0; padding-bottom: 300px; }
-  .pv-hero-land { inset: 0 0 200px; }
-  .pv-hero-concrete, .pv-hero-stripes { inset: auto 0 0 0; height: 310px; clip-path: polygon(0 16%, 100% 0, 100% 100%, 0 100%); }
-  .pv-hero-concrete[style] { background-position: 88% 100%; background-size: auto 128%; }
-  .pv-hero-stripes { transform: translateY(-9px); }
-  .pv-hero-inner { padding: 140px 15px 60px; }
+  .pv-hero { padding-bottom: 62vw; }
+  .pv-hero-photo { background-size: 124% auto; }
+  .pv-hero-photo::after { background: linear-gradient(to top, rgba(0,0,0,0) 56vw, rgba(0,0,0,.42) 76vw, rgba(0,0,0,.5)); }
+  .pv-hero-inner { padding: 140px 15px 20px; }
   .pv-hero-copy { width: 100%; }
   .pv-hero-title { font-size: 52px; }
   .pv-hero-lead { font-size: 17px; }
